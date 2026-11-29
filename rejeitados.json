@@ -4138,5 +4138,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "5l chaleira elegance eletrica porcelana"
+ },
+ {
+  "data": "2026-11-29",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cunill",
+  "titulo": "Moedor de Café Cunill 220V - USADO",
+  "loja": "Vinni Coffee",
+  "preco": 2000.0,
+  "link": "https://vinnicoffee.com.br/produtos/moedor-de-cafe-cunill-220v-usado/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe cunill moedor usado"
+ },
+ {
+  "data": "2026-11-29",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Koro",
+  "titulo": "Máquina Koro Café e Cappuccino - USADA",
+  "loja": "Vinni Coffee",
+  "preco": 3920.0,
+  "link": "https://vinnicoffee.com.br/produtos/maquina-koro-cafe-e-cappuccino-usada/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe cappuccino koro maquina usada"
  }
 ]
