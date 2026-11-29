@@ -4090,5 +4090,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe expresso filtro filtro rede rede"
+ },
+ {
+  "data": "2026-11-29",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Cafeteira francesa de vidro de aço inoxidável, 350-1000ml, resistente ao calor, vidro de borosilicato, bule de chá, percolador de café",
+  "loja": "AliExpress",
+  "preco": 32.56,
+  "link": "https://pt.aliexpress.com/item/1005007857077831.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "350 aco cafeteira francesa inoxidavel vidro"
  }
 ]
