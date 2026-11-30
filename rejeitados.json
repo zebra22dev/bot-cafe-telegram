@@ -4294,5 +4294,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe manual manual moedor moedor portatil"
+ },
+ {
+  "data": "2026-11-30",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Delta",
+  "titulo": "Delta Q Café Torrado e Moído Cuba, Torra Média, 250g",
+  "loja": "Amazon",
+  "preco": 16.96,
+  "link": "https://www.promobit.com.br/oferta/delta-q-cafe-torrado-e-moido-cuba-torra-media-250g-3280033/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe cuba delta moido torra torrado"
+ },
+ {
+  "data": "2026-11-30",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Balança eletrónica de cozinha de alta precisão, balança de gramas mini para uso doméstico, com precisão de 0,1 g, ideal para pesar alimentos e ingredi",
+  "loja": "AliExpress",
+  "preco": 10.36,
+  "link": "https://pt.aliexpress.com/item/1005013544724719.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "alta balanca balanca cozinha eletronica precisao"
  }
 ]
