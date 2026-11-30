@@ -4318,5 +4318,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "alta balanca balanca cozinha eletronica precisao"
+ },
+ {
+  "data": "2026-11-30",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor de café manual, moedor de café com manivela, moedor de café com mós de aço ajustáveis",
+  "loja": "AliExpress",
+  "preco": 381.46,
+  "link": "https://pt.aliexpress.com/item/1005013707292208.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe cafe manivela manual moedor moedor"
  }
 ]
