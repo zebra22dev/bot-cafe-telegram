@@ -4270,5 +4270,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "380g army cafe caffeine choconilla supercoffee"
+ },
+ {
+  "data": "2026-11-30",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor manual Moedor de café manual com mós de aço, ajustável, portátil, com manivela, para casa, espresso e pour over",
+  "loja": "AliExpress",
+  "preco": 72.19,
+  "link": "https://pt.aliexpress.com/item/1005013706950282.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe manual manual moedor moedor mos"
+ },
+ {
+  "data": "2026-11-30",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor manual Moedor de café manual portátil com mós ajustáveis para casa, viagem, espresso e pour over",
+  "loja": "AliExpress",
+  "preco": 135.59,
+  "link": "https://pt.aliexpress.com/item/1005013693313606.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe manual manual moedor moedor portatil"
  }
 ]
