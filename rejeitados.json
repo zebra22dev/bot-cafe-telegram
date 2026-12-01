@@ -4546,5 +4546,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "ajustaveis cafe distribuidor espresso inclinacoes nivelador"
+ },
+ {
+  "data": "2026-12-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Canudo",
+  "titulo": "Mini Copo Termico 90ml Aco Inoxidavel com Canudo Tampa Cafe Uisque",
+  "loja": "AliExpress",
+  "preco": 37.2,
+  "link": "https://pt.aliexpress.com/item/1005013560019824.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "90ml aco copo inoxidavel mini termico"
  }
 ]
