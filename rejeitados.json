@@ -1512,14 +1512,14 @@
   "chave": "100 aco espumar inoxidavel jarra leite"
  },
  {
-  "data": "2026-11-25",
+  "data": "2026-12-01",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Aquece",
   "titulo": "Chaleira Elétrica Inox 1,8L 1000W ou 1200W Desligamento Automático - Bule Jarra Cafeteira Elétrica Aquece Água Rápido",
   "loja": "Shopee",
   "preco": 35.12,
-  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-18l-1000w-ou-1200w-desligamento-automatico-bule-jarra-cafeteira-eletrica-aquece-agua-rapido-3216942/",
-  "vezes": 5,
+  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-18l-1000w-ou-1200w-desligamento-automatico-bule-jarra-cafeteira-eletrica-aquece-agua-rapido-3282839/",
+  "vezes": 6,
   "novo": false,
   "chave": "1000w 1200w 8l chaleira eletrica ou"
  },
@@ -4414,5 +4414,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "c5 cafe manual manual moedor moedor"
+ },
+ {
+  "data": "2026-12-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "AIRFLOW",
+  "titulo": "Jarra para espumar leite AIRFLOW x WPM, 450 ml, em aço inoxidável, para preparar leite para café, com bico fino/arredondado, acessórios para café.",
+  "loja": "AliExpress",
+  "preco": 239.99,
+  "link": "https://pt.aliexpress.com/item/1005013272018377.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "450 airflow espumar jarra leite wpm"
+ },
+ {
+  "data": "2026-12-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cozinha",
+  "titulo": "Balança Digital de Cozinha Rosa em Formato de Coração Portátil de Alta Precisão 5kg/1g 3kg/0.1g com Display LCD e Alimentação por Bateria",
+  "loja": "AliExpress",
+  "preco": 52.96,
+  "link": "https://pt.aliexpress.com/item/1005012055689066.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "balanca coracao cozinha digital formato rosa"
  }
 ]
