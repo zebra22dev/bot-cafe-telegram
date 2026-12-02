@@ -1356,14 +1356,14 @@
   "chave": "balanca balanca cha cha eletronica precisao"
  },
  {
-  "data": "2026-11-28",
+  "data": "2026-12-02",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Aço inoxidável café em pó tamper espresso pó agitador distribuidor nivelador café mexendo ferramenta de cozinha acessórios barista",
   "loja": "AliExpress",
-  "preco": 5.99,
-  "link": "https://pt.aliexpress.com/item/1005007162250370.html",
-  "vezes": 2,
+  "preco": 6.99,
+  "link": "https://pt.aliexpress.com/item/1005009326435528.html",
+  "vezes": 3,
   "novo": false,
   "chave": "aco cafe espresso inoxidavel po tamper"
  },
@@ -4738,5 +4738,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "agitador agulha cafe cafe expresso ferramenta"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Compactador",
+  "titulo": "Compactador de café expresso em alumínio para portafiltros de 51 mm, 53 mm e 58 mm.",
+  "loja": "AliExpress",
+  "preco": 31.33,
+  "link": "https://pt.aliexpress.com/item/1005013626721733.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 aluminio cafe compactador expresso portafiltros"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Infusor",
+  "titulo": "Filtro chá malha Infusor de chá de aço inoxidável com corrente, filtro de chá, difusor de chá, filtros de malha fina, filtro de café de especiarias, i",
+  "loja": "AliExpress",
+  "preco": 14.97,
+  "link": "https://pt.aliexpress.com/item/1005009409270399.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco cha cha filtro infusor malha"
  }
 ]
