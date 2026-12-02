@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-10",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Latas",
-  "titulo": "💥 Kit 2 Latas Para Mantimentos Minimalista Coffee e Sugar Alça de Couro Café e Açúcar",
-  "loja": "Telegram @ofertasdodia",
-  "preco": 59.9,
-  "link": "https://s.shopee.com.br/LohPhaWBK?lp=aff",
-  "vezes": 1,
-  "novo": false,
-  "chave": "alca coffee latas mantimentos minimalista sugar"
- },
- {
   "data": "2026-11-30",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Pítia",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "alca cafe jarra leite pratica vidro"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Preto",
+  "titulo": "Garrafa Térmica De Água Inox 800ml Preto",
+  "loja": "Mercado Livre",
+  "preco": 29.0,
+  "link": "https://www.promobit.com.br/oferta/garrafa-termica-de-agua-inox-800ml-preto-3288283/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "800ml agua garrafa termica"
  }
 ]
