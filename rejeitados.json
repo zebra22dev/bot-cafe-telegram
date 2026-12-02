@@ -2,18 +2,6 @@
  {
   "data": "2026-11-10",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Ferramentas",
-  "titulo": "Ferramentas IKAPE para Espresso WDT, agitador de espresso ajustável, ferramenta distribuidora de espresso com agulhas e suporte magnético, acessório p",
-  "loja": "AliExpress",
-  "preco": 61.81,
-  "link": "https://pt.aliexpress.com/item/1005013584012011.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "agitador espresso espresso ferramentas ikape wdt"
- },
- {
-  "data": "2026-11-10",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Agitador",
   "titulo": "Agitador de pó de café expresso, agulhas de aço inoxidável, nivelador, ferramentas wdt, agitação de café, acessórios de barista",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "conjunto copos jarra tema vidro vidro"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "💥 Chaleira Elétrica Inox 1.8 Litros Desligamento Automático Aquecimento Rápido",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 29.92,
+  "link": "https://s.shopee.com.br/4VepANRH3Y?lp=aff",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aquecimento automatico chaleira desligamento eletrica litros"
  }
 ]
