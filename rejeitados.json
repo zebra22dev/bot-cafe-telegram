@@ -4714,5 +4714,29 @@
   "vezes": 1,
   "novo": false,
   "chave": "cha copo gato padrao vidro vidro"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "OANKR",
+  "titulo": "OANKR WDT Distribuidor de Café com Cabo de Madeira, Ferramenta Niveladora e Agitador de Espresso, Acessórios para Barista",
+  "loja": "AliExpress",
+  "preco": 7.47,
+  "link": "https://pt.aliexpress.com/item/1005011830974503.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cabo cafe distribuidor madeira oankr wdt"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agitador",
+  "titulo": "Agitador de café expresso, agulha de café, ferramenta de distribuição, portátil, misturadores de café, dispensadores de adulteração, acessórios para b",
+  "loja": "AliExpress",
+  "preco": 7.29,
+  "link": "https://pt.aliexpress.com/item/1005010460308365.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agitador agulha cafe cafe expresso ferramenta"
  }
 ]
