@@ -2,18 +2,6 @@
  {
   "data": "2026-11-10",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Cozinha",
-  "titulo": "Balança Digital de Cozinha Mini 3000g 0.1g Balança de Precisão para Joias e Alimentos com Função Tare e LCD",
-  "loja": "AliExpress",
-  "preco": 9.99,
-  "link": "https://pt.aliexpress.com/item/1005006861156081.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "1g 3000g balanca cozinha digital mini"
- },
- {
-  "data": "2026-11-10",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Ferramentas",
   "titulo": "Ferramentas IKAPE para Espresso WDT, agitador de espresso ajustável, ferramenta distribuidora de espresso com agulhas e suporte magnético, acessório p",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe ceramica co home metal moedor"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Copos",
+  "titulo": "Vidro Conjunto de Jarra de Vidro e 2 Copos com Tema de Peixe e Árvore de Natal, Jarra de Chá de Vidro de 1600ML para Bebidas, Café, Leite, Água, Prese",
+  "loja": "AliExpress",
+  "preco": 159.99,
+  "link": "https://pt.aliexpress.com/item/1005013584562786.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "conjunto copos jarra tema vidro vidro"
  }
 ]
