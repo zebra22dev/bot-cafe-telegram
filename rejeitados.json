@@ -4774,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe camada jarra madeira pecas vidro"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Borossilicato",
+  "titulo": "Cafeteira Francesa Expresso 600ML em Borossilicato Transparente para Casa e Cozinha Home & Co",
+  "loja": "WebContinental",
+  "preco": 45.68,
+  "link": "https://www.webcontinental.com.br/cafeteira-francesa-expresso-600ml-borossilicato-transparente-para-cozinha-e-mesa-posta-home-e-co-006757002297/p",
+  "vezes": 1,
+  "novo": true,
+  "chave": "600ml borossilicato cafeteira expresso francesa transparente"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Home",
+  "titulo": "Moedor de Café Home & Co em Cerâmica e Metal Branco para Casa e Cozinha Utilidades",
+  "loja": "WebContinental",
+  "preco": 83.18,
+  "link": "https://www.webcontinental.com.br/moedor-de-cafe-home-e-co-em-ceramica-e-metal-branco-para-cozinha-e-casa-006757000756/p",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe ceramica co home metal moedor"
  }
 ]
