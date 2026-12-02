@@ -2,18 +2,6 @@
  {
   "data": "2026-11-10",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Lâminas",
-  "titulo": "Moedor Multifuncional De Café 110V Com Design Em Aço Inoxidável 4 Lâminas",
-  "loja": "",
-  "preco": 31.99,
-  "link": "https://s.shopee.com.br/1qdKKpX1Cw",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco cafe design inoxidavel moedor multifuncional"
- },
- {
-  "data": "2026-11-10",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Latas",
   "titulo": "💥 Kit 2 Latas Para Mantimentos Minimalista Coffee e Sugar Alça de Couro Café e Açúcar",
   "loja": "Telegram @ofertasdodia",
@@ -2976,14 +2964,14 @@
   "chave": "51 53 58mm cafe calcadeira madeira"
  },
  {
-  "data": "2026-11-25",
+  "data": "2026-12-02",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Pour-over",
   "titulo": "Chaleira de Café Pour-over de 600ml com Alça de Madeira, Bico Gooseneck e Display de Temperatura, Compacta e de Grau Alimentício para Uso em Bancada",
   "loja": "AliExpress",
-  "preco": 33.25,
+  "preco": 13.21,
   "link": "https://pt.aliexpress.com/item/1005013054616916.html",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "600ml alca cafe chaleira over pour"
  },
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "63mm desdentado ervas metal moedor pecas"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Prática",
+  "titulo": "Jarra de Vidro Prática para Café e Leite com Alça Confortável, Portátil e Resistente para Chá",
+  "loja": "AliExpress",
+  "preco": 18.23,
+  "link": "https://pt.aliexpress.com/item/1005011712326658.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "alca cafe jarra leite pratica vidro"
  }
 ]
