@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-30",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Pítia",
-  "titulo": "Chaleira Elétrica Inox 2 Litros 1500w Jarra Desligamento Automático Aquecimento Rápido Bule Pítia",
-  "loja": "Mercado Livre",
-  "preco": 38.0,
-  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-2-litros-1500w-jarra-desligamento-automatico-aquecimento-rapido-bule-pitia-3184834/",
-  "vezes": 9,
-  "novo": false,
-  "chave": "1500w chaleira desligamento eletrica jarra litros"
- },
- {
   "data": "2026-11-10",
   "motivo": "marca não reconhecida",
   "possivel_marca": "QUEM",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "800ml agua garrafa termica"
+ },
+ {
+  "data": "2026-12-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agulhas",
+  "titulo": "Distribuidor de Agulhas para Espresso, Ferramenta de Distribuição de Café Espresso, Misturador de Precisão com Ímãs para Distribuição de Café",
+  "loja": "AliExpress",
+  "preco": 32.92,
+  "link": "https://pt.aliexpress.com/item/1005010809885346.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agulhas cafe distribuicao distribuidor espresso ferramenta"
  }
 ]
