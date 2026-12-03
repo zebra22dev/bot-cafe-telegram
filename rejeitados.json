@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-12",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Núcleo",
-  "titulo": "Mini mão agitar moagem manual, Aço inoxidável conveniente, Núcleo cerâmico, Moedor de café, Máquina de café visual, Novo",
-  "loja": "AliExpress",
-  "preco": 11.73,
-  "link": "https://pt.aliexpress.com/item/1005007030621278.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "aco agitar manual mao mini moagem"
- },
- {
   "data": "2026-11-11",
   "motivo": "marca não reconhecida",
   "possivel_marca": "HTMCK",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco bico inoxidavel jarra leite mini"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de aço inoxidável de 350 ml para café e leite, ideal para preparar latte art, com alça confortável, para espumar leite para espresso e cappuccin",
+  "loja": "AliExpress",
+  "preco": 26.02,
+  "link": "https://pt.aliexpress.com/item/1005013307219208.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "350 aco cafe inoxidavel jarra ml"
  }
 ]
