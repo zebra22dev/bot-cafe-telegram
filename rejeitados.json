@@ -2,18 +2,6 @@
  {
   "data": "2026-11-11",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Moinho de ervas de liga de zinco 2 polegadas, moedor de padrão de cachorro, triturador de especiarias e tabaco, moedor de charutos, acessórios para fu",
-  "loja": "AliExpress",
-  "preco": 5.99,
-  "link": "https://pt.aliexpress.com/item/1005008172992384.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "ervas liga moedor moinho polegadas zinco"
- },
- {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Gotejamento",
   "titulo": "Chaleira de Gotejamento de Café em Aço Inoxidável com Bico Longo 800ml para Café de Filtro, Bico de Pescoço de Ganso para Fogão de Cozinha Doméstica",
   "loja": "AliExpress",
@@ -3972,14 +3960,14 @@
   "chave": "cafe conjunto filtro infusao por preparar"
  },
  {
-  "data": "2026-11-30",
+  "data": "2026-12-03",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Lungo",
   "titulo": "Cafeteira Elétrica Cápsulas Espresso e Lungo 110V 1400W Automática Compacta IDALI LIFE",
   "loja": "Shopee",
-  "preco": 240.79,
-  "link": "https://s.shopee.com.br/4fyCLRhQav?lp=aff",
-  "vezes": 2,
+  "preco": 280.0,
+  "link": "https://www.promobit.com.br/oferta/cafeteira-eletrica-capsulas-espresso-e-lungo-110v-1400w-automatica-compacta-idali-life-3278338/",
+  "vezes": 3,
   "novo": false,
   "chave": "1400w cafeteira capsulas eletrica espresso lungo"
  },
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "ajustavel cafe distribuicao expresso ferramenta nivelador"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de leite latte arte antiaderente fácil de usar canecas copo de aço inoxidável corpo reto prateado café creme jarro de espuma de leite",
+  "loja": "AliExpress",
+  "preco": 8.53,
+  "link": "https://pt.aliexpress.com/item/1005009552107090.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "antiaderente arte facil jarra latte leite"
  }
 ]
