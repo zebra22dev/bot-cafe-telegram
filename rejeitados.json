@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "SoftAura",
-  "titulo": "Garrafa Térmica SoftAura de Aço Inoxidável com Display LED de Temperatura 500ML-1L, Copo Portátil a Vácuo SUS304, Novo 2026",
-  "loja": "AliExpress",
-  "preco": 43.82,
-  "link": "https://pt.aliexpress.com/item/1005007805644243.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco display garrafa inoxidavel softaura termica"
- },
- {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "400ml drinkware margarida garrafa de água personalizada garrafa térmica de aço inoxidável itens de bebida frascos de vácuo simples das mulheres dos ho",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005007614753436.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "400ml agua drinkware garrafa margarida personalizada"
- },
- {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Chá",
-  "titulo": "Copo Térmico Isolado a Vácuo de 800ml, Garrafa de Água em Aço Inoxidável 304 com Filtro para Chá, Garrafa Esportiva à Prova de Vazamentos para Ativida",
-  "loja": "AliExpress",
-  "preco": 22.02,
-  "link": "https://pt.aliexpress.com/item/1005013104864603.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "800ml copo garrafa isolado termico vacuo"
- },
- {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4762,41 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco agulha cafe distribuicao ferramenta inoxidavel"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ferramentas",
+  "titulo": "Ferramentas WDT: Distribuidor de Agulhas de Aço Inoxidável de Precisão para Café Espresso, Nivelador e Distribuição Uniforme – Acessórios Essenciais p",
+  "loja": "AliExpress",
+  "preco": 6.99,
+  "link": "https://pt.aliexpress.com/item/1005012471984791.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco agulhas distribuidor ferramentas inoxidavel wdt"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Latte",
+  "titulo": "Aço inoxidável Latte café leite jarro, espumante jarro, Pull Flower Cup, Frother leite espuma ferramenta, 0.35-0.6L",
+  "loja": "AliExpress",
+  "preco": 53.71,
+  "link": "https://pt.aliexpress.com/item/1005005778104873.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco cafe inoxidavel jarro latte leite"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Chaleira profissional para preparar café por infusão, em aço inoxidável 304, com bico de ganso para controle preciso do fluxo, ideal para uso doméstic",
+  "loja": "AliExpress",
+  "preco": 30.23,
+  "link": "https://pt.aliexpress.com/item/1005013329277541.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe chaleira infusao por preparar profissional"
  }
 ]
