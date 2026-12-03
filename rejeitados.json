@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Gotejamento",
-  "titulo": "Chaleira de Gotejamento de Café em Aço Inoxidável com Bico Longo 800ml para Café de Filtro, Bico de Pescoço de Ganso para Fogão de Cozinha Doméstica",
-  "loja": "AliExpress",
-  "preco": 172.59,
-  "link": "https://pt.aliexpress.com/item/1005013579806263.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco bico cafe chaleira gotejamento inoxidavel"
- },
- {
   "data": "2026-12-01",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Mais",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "antiaderente arte facil jarra latte leite"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Gooseneck",
+  "titulo": "Aço inoxidável Gooseneck Coffee Pot, precisão Fluxo Espresso Chaleira",
+  "loja": "AliExpress",
+  "preco": 34.62,
+  "link": "https://pt.aliexpress.com/item/1005005825943000.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco coffee gooseneck inoxidavel pot precisao"
  }
 ]
