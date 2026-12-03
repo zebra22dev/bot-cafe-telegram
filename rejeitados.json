@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-16",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Após",
-  "titulo": "Chaleira Elétrica Com Auto Desligamento Automático Após Fervura Jarra Inox Best 2 Litros Top",
-  "loja": "",
-  "preco": 31.49,
-  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-com-auto-desligamento-automatico-apos-fervura-jarra-inox-best-2-litros-top-3217898/",
-  "vezes": 2,
-  "novo": false,
-  "chave": "apos auto automatico chaleira desligamento eletrica"
- },
- {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "ESSE",
-  "titulo": "ESSE É Gourmet ☕ Café Portinari, Torrado e Moído PARA DEIXAR MAIS Saboroso e marcante",
-  "loja": "Telegram @pechinchou",
-  "preco": 17.9,
-  "link": "https://pechin.co/132115",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe esse gourmet moido portinari torrado"
- },
- {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Rotativo",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "300ml cafeteira expresso italiana moka xicaras"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ferramenta",
+  "titulo": "Distribuidor de Café Espresso 51 53 58mm, Ferramenta Ajustável para Nivelar e Compactar Café, Acessório Profissional para Máquina de Barista, para Cas",
+  "loja": "AliExpress",
+  "preco": 25.87,
+  "link": "https://pt.aliexpress.com/item/1005012723032028.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 53 58mm cafe distribuidor espresso"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cabo",
+  "titulo": "Cabo de Máquina de Café Estilo Italiano em Aço Inoxidável 51mm 58mm, Compactador de Pó de Espresso Sólido e Distribuidor de P...",
+  "loja": "AliExpress",
+  "preco": 46.34,
+  "link": "https://pt.aliexpress.com/item/1005009106788781.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco cabo cafe estilo italiano maquina"
  }
 ]
