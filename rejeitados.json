@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-01",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Mais",
-  "titulo": "Cafeteira Italiana Moka Expresso Inox 300ml Para 6 Xícaras, Café Mais Encorpado, Intenso E Aromático, Preparo Rápido Sem Filtro, Design Clássico,",
-  "loja": "Amazon",
-  "preco": 37.99,
-  "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-moka-expresso-inox-300ml-para-6-xicaras-cafe-mais-encorpado-intenso-e-aromatico-preparo-rapido-sem-filtro-design-classico-3148836/",
-  "vezes": 18,
-  "novo": false,
-  "chave": "300ml cafeteira expresso italiana moka xicaras"
- },
- {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Kit Garrafa Térmica Conjunto Frasco A Vácuo 500ml Com 3 Xícaras",
-  "loja": "AliExpress",
-  "preco": 11.99,
-  "link": "https://pt.aliexpress.com/item/1005007516198836.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "500ml conjunto frasco garrafa termica vacuo"
- },
- {
   "data": "2026-11-11",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Atividades",
@@ -2604,14 +2580,14 @@
   "chave": "650ml aco azul explorer garrafa termica"
  },
  {
-  "data": "2026-11-24",
+  "data": "2026-12-03",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Cerâmica",
   "titulo": "Cerâmica Sugar Creamer and Milk Pots Jarro, Jarra de tempero, Creamer Container, Copa, Louça, Branco, Utensílios de cozinha, Cafeteira",
   "loja": "AliExpress",
-  "preco": 12.73,
+  "preco": 6.99,
   "link": "https://pt.aliexpress.com/item/1005005084492790.html",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "and ceramica creamer milk pots sugar"
  },
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco coffee gooseneck inoxidavel pot precisao"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agitador",
+  "titulo": "Agitador Rotativo 51mm 53mm 58mm, Distribuidor de Agulhas, Acessórios Magnéticos para Cafeteira, Ferramentas de Barista",
+  "loja": "AliExpress",
+  "preco": 52.81,
+  "link": "https://pt.aliexpress.com/item/1005013610426589.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51mm 53mm 58mm agitador distribuidor rotativo"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Peça",
+  "titulo": "1 Peça Canecas para Arte em Leite e Café Latte com Design Floral e Espigões, 100/350/600ml",
+  "loja": "AliExpress",
+  "preco": 11.58,
+  "link": "https://pt.aliexpress.com/item/1005009718568235.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "arte cafe canecas latte leite peca"
  }
 ]
