@@ -2,18 +2,6 @@
  {
   "data": "2026-11-11",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Portafiltro",
-  "titulo": "Portafiltro sem fundo de 54 mm, com suporte para filtro de café, cabo em aço inoxidável, para uso em máquinas de café expresso e por baristas.",
-  "loja": "AliExpress",
-  "preco": 126.59,
-  "link": "https://pt.aliexpress.com/item/1005013485853496.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "54 fundo mm portafiltro sem suporte"
- },
- {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Moinho de ervas de liga de zinco 2 polegadas, moedor de padrão de cachorro, triturador de especiarias e tabaco, moedor de charutos, acessórios para fu",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "1500w chaleira desligamento eletrica jarra litros"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ferramenta",
+  "titulo": "Ferramenta para distribuição de café expresso, nivelador ajustável para portafiltros de 51 mm, 53 mm e 58 mm, acessório para prensar o pó de café.",
+  "loja": "AliExpress",
+  "preco": 16.39,
+  "link": "https://pt.aliexpress.com/item/1005013372019323.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "ajustavel cafe distribuicao expresso ferramenta nivelador"
  }
 ]
