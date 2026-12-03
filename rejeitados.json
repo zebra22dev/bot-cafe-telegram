@@ -2,18 +2,6 @@
  {
   "data": "2026-11-13",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "ALLMIX",
-  "titulo": "ALLMIX Cafeteira de Prensa Francesa de Vidro 600ml",
-  "loja": "Amazon",
-  "preco": 21.79,
-  "link": "https://www.promobit.com.br/oferta/allmix-cafeteira-de-prensa-francesa-de-vidro-600ml-2984606/",
-  "vezes": 2,
-  "novo": false,
-  "chave": "600ml allmix cafeteira francesa prensa vidro"
- },
- {
-  "data": "2026-11-13",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Chá",
   "titulo": "Cafeteira Prensa Francesa 350ml600ml | Café Chá e Leite Cremoso",
   "loja": "TikTok Shop ",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "baratinho cafe coador papel precisar sem"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Mimo",
+  "titulo": "Mimo Style Cafeteira Prensa Francesa, Capacidade P 350 Ml - (amazon)",
+  "loja": "Amazon",
+  "preco": 23.0,
+  "link": "https://www.promobit.com.br/oferta/mimo-style-cafeteira-prensa-francesa-capacidade-p-350-ml-amazon-3254810/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafeteira capacidade francesa mimo prensa style"
  }
 ]
