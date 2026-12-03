@@ -2,18 +2,6 @@
  {
   "data": "2026-11-11",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Atividades",
-  "titulo": "Garrafa Térmica Portátil de 800ML para Atividades ao Ar Livre com Filtro de Chá, Copo Térmico de Aço Inoxidável, Garrafa à Prova de Vazamentos para Es",
-  "loja": "AliExpress",
-  "preco": 22.83,
-  "link": "https://pt.aliexpress.com/item/1005011956268971.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "800ml ao atividades garrafa portatil termica"
- },
- {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "SoftAura",
   "titulo": "Garrafa Térmica SoftAura de Aço Inoxidável com Display LED de Temperatura 500ML-1L, Copo Portátil a Vácuo SUS304, Novo 2026",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "arte cafe canecas latte leite peca"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agulha",
+  "titulo": "Agulha de Distribuição de Café em Aço Inoxidável, Ferramenta WDT para Espresso, Acessórios Quebradores de Pó de Café Tipo Agulha para Barista",
+  "loja": "AliExpress",
+  "preco": 30.47,
+  "link": "https://pt.aliexpress.com/item/1005013073603299.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco agulha cafe distribuicao ferramenta inoxidavel"
  }
 ]
