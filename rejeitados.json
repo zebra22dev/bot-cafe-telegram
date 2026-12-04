@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Garrafa de água isolada de aço inoxidável 304, 620/720ml, copo de gelo para carro, copo térmico de palha, copo de café, copo de vácuo frio e quente",
-  "loja": "AliExpress",
-  "preco": 62.2,
-  "link": "https://pt.aliexpress.com/item/1005009578284745.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "304 aco agua garrafa inoxidavel isolada"
- },
- {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe compactador distribuidor espresso pressao tampao"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Chaleira de vidro com bico longo para infusão e café expresso, jarra de leite com filtro para casa, bar e preparo de chá",
+  "loja": "AliExpress",
+  "preco": 126.59,
+  "link": "https://pt.aliexpress.com/item/1005013663995219.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "bico cafe chaleira infusao longo vidro"
  }
 ]
