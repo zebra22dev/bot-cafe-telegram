@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Distribuidor de café ferramenta de distribuição de café expresso/nivelador 3 inclinações angulares ajustável palma da mão se encaixa 51/53/58mm portát",
-  "loja": "AliExpress",
-  "preco": 11.99,
-  "link": "https://pt.aliexpress.com/item/1005006914403173.html",
-  "vezes": 4,
-  "novo": false,
-  "chave": "cafe cafe distribuicao distribuidor expresso ferramenta"
- },
- {
   "data": "2026-11-11",
   "motivo": "marca não reconhecida",
   "possivel_marca": "ESSA",
@@ -2196,14 +2184,14 @@
   "chave": "250g cafe gourmet minas sul"
  },
  {
-  "data": "2026-11-27",
+  "data": "2026-12-04",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Ferramenta",
   "titulo": "Distribuidor de Café Ferramenta de Distribuição/Nivelador de Espresso com 3 Rampas Anguladas Ajustáveis, Tamper de Palma, Compatível com Porta-Filtro ",
   "loja": "AliExpress",
-  "preco": 9.99,
-  "link": "https://pt.aliexpress.com/item/1005012961134020.html",
-  "vezes": 3,
+  "preco": 23.06,
+  "link": "https://pt.aliexpress.com/item/1005013671707100.html",
+  "vezes": 4,
   "novo": false,
   "chave": "cafe distribuicao distribuidor espresso ferramenta nivelador"
  },
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "bico cafe chaleira infusao longo vidro"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "WDT",
+  "titulo": "Tamper de café em aço inoxidável, agitador de pó de espresso, distribuidor e nivelador, ferramentas WDT, barra para mexer em cafés, acessórios para ba",
+  "loja": "AliExpress",
+  "preco": 11.47,
+  "link": "https://pt.aliexpress.com/item/1005013638152920.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco agitador cafe inoxidavel po tamper"
  }
 ]
