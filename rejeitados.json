@@ -2,30 +2,6 @@
  {
   "data": "2026-11-11",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Jarra de espuma de leite em aço inoxidável, 350/600/1000ml, copo, barista, café, latte, cappuccino, expresso, creme de leite kflhb01",
-  "loja": "AliExpress",
-  "preco": 10.78,
-  "link": "https://pt.aliexpress.com/item/1005010207803552.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "350 aco espuma inoxidavel jarra leite"
- },
- {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "LYOR",
-  "titulo": "LYOR Conjunto 2 Canecas em Vidro para Café com Frase ''Saiba Florir'' Capacidade 220ml",
-  "loja": "Telegram @cupons",
-  "preco": 10.0,
-  "link": "https://www.promobit.com.br/oferta/lyor-conjunto-2-canecas-em-vidro-para-cafe-com-frase-saiba-florir-capacidade-220ml-3230041/",
-  "vezes": 5,
-  "novo": false,
-  "chave": "cafe canecas conjunto frase lyor vidro"
- },
- {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Tres",
   "titulo": "Cafeteira Tres Automática Lov Vermelha Vermelho",
   "loja": "Mercado Livre",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "400 600ml cafeteira filtro funil jarra"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de espuma de leite em aço inoxidável, bico longo e arredondado, jarro de arte latte, aquecedor de leite profissional, acessório de vapor para ba",
+  "loja": "AliExpress",
+  "preco": 29.48,
+  "link": "https://pt.aliexpress.com/item/1005009271854643.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco bico espuma inoxidavel jarra leite"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "NN71",
+  "titulo": "【NN71】12,5/30ml Mini Jarro de Espuma de Leite de Café Latte Art Jarra de Espuma de Leite Jarra de Medição de Aço Inoxidável Pote",
+  "loja": "AliExpress",
+  "preco": 6.99,
+  "link": "https://pt.aliexpress.com/item/1005009973216955.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "30ml espuma jarro leite mini nn7112"
  }
 ]
