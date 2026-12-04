@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Aerolight",
-  "titulo": "Garrafa Térmica Aerolight Rose Quartz 591ml",
-  "loja": "Amazon",
-  "preco": 116.0,
-  "link": "https://www.promobit.com.br/oferta/garrafa-termica-aerolight-rose-quartz-591ml-3241836/",
-  "vezes": 2,
-  "novo": false,
-  "chave": "591ml aerolight garrafa quartz rose termica"
- },
- {
   "data": "2026-11-12",
   "motivo": "marca não reconhecida",
   "possivel_marca": "MODUS",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "51 53 58mm cafe calcadeira portatil"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "HTMCK",
+  "titulo": "Balança digital de café expresso HTMCK recarregável por USB com temporizador e tela LED, balança de cozinha de precisão 3kg 0,1g",
+  "loja": "AliExpress",
+  "preco": 61.99,
+  "link": "https://pt.aliexpress.com/item/1005013688321789.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "balanca cafe digital expresso htmck recarregavel"
  }
 ]
