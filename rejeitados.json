@@ -2,18 +2,6 @@
  {
   "data": "2026-11-12",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "MODUS",
-  "titulo": "MODUS Garrafa Térmica Aço Inoxidável 950ml",
-  "loja": "Amazon",
-  "preco": 57.49,
-  "link": "https://www.promobit.com.br/oferta/modus-garrafa-termica-aco-inoxidavel-950ml-3204460/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "950ml aco garrafa inoxidavel modus termica"
- },
- {
-  "data": "2026-11-12",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "WDT",
   "titulo": "Espresso WDT Ferramenta Agitador Espresso para Agitador de Café em Pó, Ferramenta de Distribuição para Portafilter, WDT, 51mm, 54mm, 53mm, 58mm",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "balanca cafe digital expresso htmck recarregavel"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Portafiltro",
+  "titulo": "Portafiltro de espresso sem fundo de 51 mm, cesto de filtro em aço inoxidável 304, compatível com máquinas de café DL EC680 EC685",
+  "loja": "AliExpress",
+  "preco": 99.59,
+  "link": "https://pt.aliexpress.com/item/1005013639415827.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 espresso fundo mm portafiltro sem"
  }
 ]
