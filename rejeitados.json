@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-12",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "WDT",
-  "titulo": "Espresso WDT Ferramenta Agitador Espresso para Agitador de Café em Pó, Ferramenta de Distribuição para Portafilter, WDT, 51mm, 54mm, 53mm, 58mm",
-  "loja": "AliExpress",
-  "preco": 19.91,
-  "link": "https://pt.aliexpress.com/item/1005006867957432.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "agitador agitador espresso espresso ferramenta wdt"
- },
- {
   "data": "2026-11-17",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Prateada",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "51 espresso fundo mm portafiltro sem"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Mochila",
+  "titulo": "Mochila Multifuncional para Atividades ao Ar Livre, Mochila Dobrável Leve, Impermeável, em Tecido de Nylon, Bolsa Esportiva para Camping, Caminhadas e",
+  "loja": "AliExpress",
+  "preco": 6.99,
+  "link": "https://pt.aliexpress.com/item/1005007345060390.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "ao ar atividades livre mochila multifuncional"
  }
 ]
