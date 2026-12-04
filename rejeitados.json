@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-12",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "SUS316",
-  "titulo": "Garrafa Térmica de Aço Inoxidável SUS316 500ml/600ml com Alça para Bebidas Quentes e Frias para Atividades ao Ar Livre",
-  "loja": "AliExpress",
-  "preco": 18.46,
-  "link": "https://pt.aliexpress.com/item/1005011877070739.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "500ml aco garrafa inoxidavel sus316 termica"
- },
- {
   "data": "2026-11-11",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "53 58 cafe expresso prensa profissional"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agitador",
+  "titulo": "Agitador de Café Espresso WDT, Ferramenta de Distribuição com Agulhas de Aço Inoxidável, Distribuidor de Pó de Café, Acessórios para Barista, Utensíli",
+  "loja": "AliExpress",
+  "preco": 6.99,
+  "link": "https://pt.aliexpress.com/item/1005012693774501.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agitador cafe distribuicao espresso ferramenta wdt"
  }
 ]
