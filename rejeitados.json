@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Balança cozinha alta precisão Balança de cozinha de alta precisão, 10kg, joias eletrônicas, balança de cozimento de alimentos, ferramenta de medição m",
-  "loja": "AliExpress",
-  "preco": 40.91,
-  "link": "https://pt.aliexpress.com/item/1005009889707923.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "alta balanca balanca cozinha cozinha precisao"
- },
- {
-  "data": "2026-11-11",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Espumar",
-  "titulo": "Jarra Mini para Espumar Leite de Café 12,5/30ml, Jarra Medidora de Aço Inoxidável para Latte Art",
-  "loja": "AliExpress",
-  "preco": 11.42,
-  "link": "https://pt.aliexpress.com/item/1005013514504317.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "12 cafe espumar jarra leite mini"
- },
- {
   "data": "2026-12-02",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Cremeira",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "balanca cafe cofftime digital dosagem nova"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "51/53/58mm pressão constante calcadeira de café de aço inoxidável calcadeira de café mola-carregada calibrada em pó imprensa fabricante café uso",
+  "loja": "AliExpress",
+  "preco": 114.59,
+  "link": "https://pt.aliexpress.com/item/1005008272561566.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 53 58mm calcadeira constante pressao"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agitador",
+  "titulo": "1 Unidade Agitador de Café Espresso em Aço Inoxidável com Agulhas, Ferramenta Distribuidora de Pó de Café WDT, Acessórios para Barista",
+  "loja": "AliExpress",
+  "preco": 6.99,
+  "link": "https://pt.aliexpress.com/item/1005012400363781.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco agitador cafe espresso inoxidavel unidade"
  }
 ]
