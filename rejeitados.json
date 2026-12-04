@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Balança de cozinha digital eletrônica balança de café portátil com temporizador alta precisão 5kg 0.1g lcd balanças eletrônicas de gotejamento",
-  "loja": "AliExpress",
-  "preco": 19.99,
-  "link": "https://pt.aliexpress.com/item/1005006678175252.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "balanca balanca cafe cozinha digital eletronica"
- },
- {
   "data": "2026-11-12",
   "motivo": "marca não reconhecida",
   "possivel_marca": "SUS316",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "1pc cafe calcadeira distribuidor ferramenta universal"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Alça",
+  "titulo": "Prensa de café expresso profissional 58/53/51mm - Prensa de café de alumínio com anel de dosagem - Alça ergonômica Ferramenta e acessórios para barist",
+  "loja": "AliExpress",
+  "preco": 7.81,
+  "link": "https://pt.aliexpress.com/item/1005009445664467.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "53 58 cafe expresso prensa profissional"
  }
 ]
