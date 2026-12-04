@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Base",
-  "titulo": "Tamper Base Plana/Roscada Tamper de Café 51/53/58MM com Molas de Retorno Automático, Nivelador de Café com Cabo de Madeira, Base Plana/Roscada, Prensa",
-  "loja": "AliExpress",
-  "preco": 21.99,
-  "link": "https://pt.aliexpress.com/item/1005011708287830.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "base cafe plana roscada tamper tamper"
- },
- {
   "data": "2026-11-12",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Jarro",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco automatico chaleira desligamento eletrica litros"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agitador",
+  "titulo": "1PC Agitador de Café Espresso em Aço Inoxidável com Agulhas, Ferramenta Distribuidora de Pó de Café WDT, Acessórios para Barista, Novo",
+  "loja": "AliExpress",
+  "preco": 6.99,
+  "link": "https://pt.aliexpress.com/item/1005011931646885.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1pc aco agitador cafe espresso inoxidavel"
  }
 ]
