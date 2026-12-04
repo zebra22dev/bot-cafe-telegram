@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-12",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Compactador",
-  "titulo": "Compactador de Pó de Café em Aço Inoxidável, Misturador de Pó de Café Concentrado, Distribuidor, Nivelador, Ferramenta WDT, Agitador de Café, Baris",
-  "loja": "AliExpress",
-  "preco": 5.99,
-  "link": "https://pt.aliexpress.com/item/1005010530057476.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco cafe compactador inoxidavel misturador po"
- },
- {
-  "data": "2026-11-12",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Homix",
-  "titulo": "Suporte de filtro de café reutilizável sem fundo de 51 mm para Homix, 60 mm, 15-20 bar, para peças de máquina de café expresso",
-  "loja": "AliExpress",
-  "preco": 21.14,
-  "link": "https://pt.aliexpress.com/item/1005009742912319.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe filtro fundo reutilizavel sem suporte"
- },
- {
   "data": "2026-12-04",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Carneiri",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "chaleira conjunto cozinha generation our"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cafés",
+  "titulo": "Kit 4 Cafés Especiais em Grãos Coffee+, 250g cada",
+  "loja": "Amazon",
+  "preco": 97.45,
+  "link": "https://www.promobit.com.br/oferta/kit-4-cafes-especiais-em-graos-coffee-250g-cada-3295835/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "250g cada cafes coffee especiais graos"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Buba",
+  "titulo": "💥 Garrafa térmica Buba azul de 400 ml, com canudo e livre de BPA",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 67.0,
+  "link": "https://meli.la/24Cxd4u",
+  "vezes": 1,
+  "novo": true,
+  "chave": "400 azul buba garrafa ml termica"
  }
 ]
