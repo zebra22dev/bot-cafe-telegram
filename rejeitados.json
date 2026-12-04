@@ -2,18 +2,6 @@
  {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Cozinha",
-  "titulo": "Balança Digital de Cozinha, Balança de Alimentos, Balança de Café, Balança Eletrônica Inteligente à Prova d'Água para Cozinhar e Assar",
-  "loja": "AliExpress",
-  "preco": 31.99,
-  "link": "https://pt.aliexpress.com/item/1005010653411429.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "alimentos balanca balanca balanca cozinha digital"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Base",
   "titulo": "Tamper Base Plana/Roscada Tamper de Café 51/53/58MM com Molas de Retorno Automático, Nivelador de Café com Cabo de Madeira, Base Plana/Roscada, Prensa",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aquecimento baratoo chaleira muito rapido"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "💥 Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 110V",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 39.9,
+  "link": "https://link.amazon/B012Akhis",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco automatico chaleira desligamento eletrica litros"
  }
 ]
