@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-25",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Chaleira de aço inoxidável para preparar café por infusão, com bico longo e estreito, ideal para uso doméstico, para baristas e para preparar café na ",
-  "loja": "AliExpress",
-  "preco": 19.44,
-  "link": "https://pt.aliexpress.com/item/1005013335120499.html",
-  "vezes": 3,
-  "novo": false,
-  "chave": "aco cafe chaleira inoxidavel por preparar"
- },
- {
-  "data": "2026-11-13",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "350/600/900ml jarro de espuma de creme de leite com escala copo de café de aço inoxidável jarro latte espresso vapor cappuccino copo",
-  "loja": "AliExpress",
-  "preco": 13.99,
-  "link": "https://pt.aliexpress.com/item/1005013031523297.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "350 600 900ml creme espuma jarro"
- },
- {
-  "data": "2026-11-13",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Vaporização",
-  "titulo": "Jarra de Vaporização de Café para Barista em Aço Inoxidável 350ml 600ml 1000ml Perfeita para Latte Art e Espuma de Leite em Cafés",
-  "loja": "AliExpress",
-  "preco": 11.88,
-  "link": "https://pt.aliexpress.com/item/1005012237628008.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco barista cafe inoxidavel jarra vaporizacao"
- },
- {
   "data": "2026-11-16",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Grande",
@@ -4798,5 +4762,41 @@
   "vezes": 1,
   "novo": true,
   "chave": "400ml 600ml cafe compartilhamento pote vidro"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cabo",
+  "titulo": "Cabo de Portafilter M10 em Madeira Maciça para Portafilter de Espresso, Peça de Reposição para Máquina de Café, Cabo Modificado, Ferramenta para Baris",
+  "loja": "AliExpress",
+  "preco": 45.69,
+  "link": "https://pt.aliexpress.com/item/1005013736811427.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cabo m10 macica madeira portafilter portafilter"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cabo",
+  "titulo": "Cabo de portafiltro com rosca M10 DIY para máquina de café italiana, acessório de café em madeira maciça, peça de reposição",
+  "loja": "AliExpress",
+  "preco": 49.39,
+  "link": "https://pt.aliexpress.com/item/1005013736421841.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cabo diy m10 maquina portafiltro rosca"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Tritan",
+  "titulo": "Suporte para papel de filtro, anel para prensa de café em Tritan resistente ao calor, auxiliar para preparo manual, acessório doméstico para café",
+  "loja": "AliExpress",
+  "preco": 53.99,
+  "link": "https://pt.aliexpress.com/item/1005013739385837.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "anel cafe filtro papel prensa suporte"
  }
 ]
