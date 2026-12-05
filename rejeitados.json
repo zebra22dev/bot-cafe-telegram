@@ -2,18 +2,6 @@
  {
   "data": "2026-11-12",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Panela",
-  "titulo": "Jogo De Panela Caçarola + Caneco(leiteira) Kit 9 Peças Cor Preto Craqueado",
-  "loja": "Mercado Livre",
-  "preco": 91.85,
-  "link": "https://www.promobit.com.br/oferta/jogo-de-panela-cacarola-canecoleiteira-kit-9-pecas-cor-preto-craqueado-3206836/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cacarola caneco jogo leiteira panela pecas"
- },
- {
-  "data": "2026-11-12",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "FRIGIDEIRA",
   "titulo": "😱 FRIGIDEIRA ANTIADERENTE ✅ Ideal Para Café Da Manhã 🥞",
   "loja": "Telegram @pechinchou",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco cafe espuma inoxidavel jarra leite"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "2 unidades de mini jarra para espumar leite, copo para creme de café expresso com bico antiderramamento, jarra pequena para leite com alça ergonómica,",
+  "loja": "AliExpress",
+  "preco": 10.04,
+  "link": "https://pt.aliexpress.com/item/1005013244619098.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "copo espumar jarra leite mini unidades"
  }
 ]
