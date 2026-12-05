@@ -2,42 +2,6 @@
  {
   "data": "2026-11-13",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Cappuccino",
-  "titulo": "É 400g de Cappuccino AMÉRICA ☕ Com Preço de Café Normal 😱 MUITO BARATOOO!!",
-  "loja": "Telegram @pechinchou",
-  "preco": 23.84,
-  "link": "https://pechin.co/149166",
-  "vezes": 1,
-  "novo": false,
-  "chave": "400g america cafe cappuccino normal preco"
- },
- {
-  "data": "2026-11-21",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Moderna",
-  "titulo": "Jarra de Leite de Aço Inoxidável Moderna 100/350/600/1000ml para Artesanato e Espuma de Leite, Jarra para Café Latte e Arte em Espuma de Leite",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005007170877648.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "100 aco inoxidavel jarra leite moderna"
- },
- {
-  "data": "2026-11-13",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Collins",
-  "titulo": "Vidro ultrafino Copo de água ultrafino, copos de coquetel, copos whisky, copos de suco, vidro Collins",
-  "loja": "AliExpress",
-  "preco": 39.7,
-  "link": "https://pt.aliexpress.com/item/4000867527723.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "agua copo copos ultrafino ultrafino vidro"
- },
- {
-  "data": "2026-11-13",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "51/53.5/58.5mm placa filtro café 51/53.5/58.5mm placa de filtro de café substituição backflush tela de malha portátil para máquina de café lidar com t",
   "loja": "AliExpress",
@@ -4798,5 +4762,41 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco cozinha espuma inoxidavel jarra leite"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cafés",
+  "titulo": "💥 Kit 4 Cafés Especiais em Grãos Coffee++: Arara, Chapada de Minas, Cerrado Mineiro e Clássico - 250g cada",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 97.0,
+  "link": "https://link.amazon/B0j2gO1UK",
+  "vezes": 1,
+  "novo": true,
+  "chave": "arara cafes chapada coffee especiais graos"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor de café manual para uso doméstico, com manivela, ferramenta de cozinha, moedor de grãos de café com mós de cerâmica, portátil e com ajuste de m",
+  "loja": "AliExpress",
+  "preco": 30.5,
+  "link": "https://pt.aliexpress.com/item/1005013177520539.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe domestico manivela manual moedor uso"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cozinha",
+  "titulo": "Balança de Cozinha Portátil 10/5kg 1g, Balança Eletrônica para Café, Superfície de Aço Inoxidável, LCD Retroiluminado, Ferramenta de Pesagem de Alimen",
+  "loja": "AliExpress",
+  "preco": 57.27,
+  "link": "https://pt.aliexpress.com/item/1005010706985197.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "10 1g 5kg balanca cozinha portatil"
  }
 ]
