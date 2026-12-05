@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-13",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Jarra para espuma de leite em aço inoxidável, 350ml, display de temperatura, batedor de leite, copo para latte art barista, cozinha",
-  "loja": "AliExpress",
-  "preco": 15.99,
-  "link": "https://pt.aliexpress.com/item/1005007038348277.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "350ml aco espuma inoxidavel jarra leite"
- },
- {
   "data": "2026-11-25",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "3d anycubic filamento impressora kg petg"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "400ml 600ml pote de compartilhamento de café de vidro diamante jarra de vidro expresso pote de café, derramar sobre filtro de café chaleira acessórios",
+  "loja": "AliExpress",
+  "preco": 50.88,
+  "link": "https://pt.aliexpress.com/item/1005008691817166.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "400ml 600ml cafe compartilhamento pote vidro"
  }
 ]
