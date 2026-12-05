@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-28",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Display",
-  "titulo": "Balança de Café Mini com Display LED, Carregamento USB, Portátil, Alta Precisão, Acessórios Profissionais para Café em Casa",
-  "loja": "AliExpress",
-  "preco": 53.99,
-  "link": "https://pt.aliexpress.com/item/1005011692679651.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "balanca cafe carregamento display led mini"
- },
- {
   "data": "2026-11-13",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Alça",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "58mm cabo cha fato madeira portafilter"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Bico",
+  "titulo": "Mini Jarra de Vidro com Bico Inclinado para Creme, Molho para Bife, Leite, Café Latte Art e Utensílio de Mesa",
+  "loja": "AliExpress",
+  "preco": 19.5,
+  "link": "https://pt.aliexpress.com/item/1005012726291702.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "bico creme inclinado jarra mini vidro"
  }
 ]
