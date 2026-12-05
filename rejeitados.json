@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-12",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "FRIGIDEIRA",
-  "titulo": "😱 FRIGIDEIRA ANTIADERENTE ✅ Ideal Para Café Da Manhã 🥞",
-  "loja": "Telegram @pechinchou",
-  "preco": 39.82,
-  "link": "https://pechin.co/148938",
-  "vezes": 1,
-  "novo": false,
-  "chave": "antiaderente cafe frigideira ideal manha"
- },
- {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Cabo",
-  "titulo": "💥 Garrafa Térmica Cabo Madeira Para Café 1l",
-  "loja": "Telegram @ofertasdodia",
-  "preco": 43.99,
-  "link": "https://cupom.cc/WBI7mR1D",
-  "vezes": 2,
-  "novo": false,
-  "chave": "1l cabo cafe garrafa madeira termica"
- },
- {
   "data": "2026-11-13",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Cappuccino",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "copo espumar jarra leite mini unidades"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Black",
+  "titulo": "Espresso Tamper with Black Wood Handle, Coffee Tools, Distribuidor, Tampers de café, 51mm, 54mm, 58mm, 51mm, 53mm, 58mm, 1Pc",
+  "loja": "AliExpress",
+  "preco": 23.86,
+  "link": "https://pt.aliexpress.com/item/1005006122025332.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "black espresso handle tamper with wood"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de espuma de leite em aço inoxidável, cozinha, café expresso, vapor, barista, artesanato, latte, cappuccino, copo de leite, jarro de espuma",
+  "loja": "AliExpress",
+  "preco": 7.81,
+  "link": "https://pt.aliexpress.com/item/1005004456146427.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco cozinha espuma inoxidavel jarra leite"
  }
 ]
