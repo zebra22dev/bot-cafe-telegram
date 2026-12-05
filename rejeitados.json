@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-03",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Jarro",
-  "titulo": "Jarro de espuma de leite e café, remendo de detecção de temperatura, escala precisa de aço inoxidável, controle de volume, ferramenta de café profissi",
-  "loja": "AliExpress",
-  "preco": 16.02,
-  "link": "https://pt.aliexpress.com/item/1005009446313135.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "cafe deteccao espuma jarro leite remendo"
- },
- {
   "data": "2026-11-15",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "1kg arabica cafe gourmet graos torrado"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor de café manual, moedor de grãos de café portátil, em aço inoxidável, com manivela, utensílio de cozinha",
+  "loja": "AliExpress",
+  "preco": 30.39,
+  "link": "https://pt.aliexpress.com/item/1005013752048828.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe cafe graos manual moedor moedor"
  }
 ]
