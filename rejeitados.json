@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-13",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Espumar",
-  "titulo": "Jarra de Leite para Espumar Café Mini Divertida em Aço Inoxidável, Jarra de Leite para Cappuccino, Copo Espumador de Leite para Latte, Jarra de Leite ",
-  "loja": "AliExpress",
-  "preco": 20.79,
-  "link": "https://pt.aliexpress.com/item/1005013582798163.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe divertida espumar jarra leite mini"
- },
- {
   "data": "2026-11-28",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Display",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco agitar manual mao mini moagem"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Chá",
+  "titulo": "Chá Portafilter com Cabo De Madeira, Fato 58mm Máquina De Café, Teapresso Portafilter, Design para Saco De Chá & Chá Quebrado",
+  "loja": "AliExpress",
+  "preco": 188.47,
+  "link": "https://pt.aliexpress.com/item/1005006063912721.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "58mm cabo cha fato madeira portafilter"
  }
 ]
