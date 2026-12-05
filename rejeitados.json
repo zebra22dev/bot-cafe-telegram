@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-15",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Jarra de espuma de leite e café latte arte jarro de espuma de leite jarro de medição de aço inoxidável espresso barista ferramenta acessórios de café",
-  "loja": "AliExpress",
-  "preco": 12.36,
-  "link": "https://pt.aliexpress.com/item/1005005272972587.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "arte cafe espuma jarra latte leite"
- },
- {
   "data": "2026-11-13",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Guarda",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "aco cafe camada dupla filtro inoxidavel"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "LCD",
+  "titulo": "Balança de cozinha de precisão com temporizador – balança digital para alimentos, ideal para confeitaria, culinária e preparo de café (visor LCD, uten",
+  "loja": "AliExpress",
+  "preco": 41.42,
+  "link": "https://pt.aliexpress.com/item/1005013603721709.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "balanca balanca cozinha digital precisao temporizador"
  }
 ]
