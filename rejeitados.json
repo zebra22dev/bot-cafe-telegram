@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-04",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Carneiri",
-  "titulo": "Cafeteira Italiana Inox Carneiri para 6 Xícaras",
-  "loja": "Mercado Livre",
-  "preco": 43.99,
-  "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-inox-carneiri-para-6-xicaras-3206620/",
-  "vezes": 10,
-  "novo": false,
-  "chave": "cafeteira carneiri italiana xicaras"
- },
- {
-  "data": "2026-11-12",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Conjunto de 7 peças: Kit de compactador de café expresso 51/53/58 mm, distribuidor de café, almofada para compactação de pó, acessórios portáteis para",
-  "loja": "AliExpress",
-  "preco": 193.99,
-  "link": "https://pt.aliexpress.com/item/1005013592119018.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "51 cafe compactador conjunto expresso pecas"
- },
- {
   "data": "2026-11-12",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Panela",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "400 azul buba garrafa ml termica"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Preta",
+  "titulo": "Garrafa Térmica Aço Inoxidável Preta 1 L",
+  "loja": "Mercado Livre",
+  "preco": 33.68,
+  "link": "https://www.promobit.com.br/oferta/garrafa-termica-aco-inoxidavel-preta-1-l-3295905/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco garrafa inoxidavel termica"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Espuma",
+  "titulo": "Jarra de Espuma de Leite para Café em Aço Inoxidável, Jarra de Vaporização para Espresso, Jarra de Espuma para Latte, Jarra de Leite para Cappuccino, ",
+  "loja": "AliExpress",
+  "preco": 19.16,
+  "link": "https://pt.aliexpress.com/item/1005012266839882.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco cafe espuma inoxidavel jarra leite"
  }
 ]
