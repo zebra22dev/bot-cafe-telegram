@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-20",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Flick",
-  "titulo": "Flick Espresso WDT Ferramenta Retrátil WDT Ferramenta para Café Espresso Ferramenta de Distribuição Telescópica 6 Agitador de Café Portátil",
-  "loja": "AliExpress",
-  "preco": 24.55,
-  "link": "https://pt.aliexpress.com/item/1005009879715409.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "espresso ferramenta flick retratil wdt wdt"
- },
- {
   "data": "2026-11-14",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Espumar",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe distribuicao ferramenta kanone rotativa wdt"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "4 unidades de porta-filtro de café sem fundo em aço inoxidável de 51 mm, acessório para máquinas de café profissionais.",
+  "loja": "AliExpress",
+  "preco": 199.59,
+  "link": "https://pt.aliexpress.com/item/1005013552219883.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe filtro fundo porta sem unidades"
  }
 ]
