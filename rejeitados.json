@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Ferramentas",
-  "titulo": "Ferramentas de distribuição de café WDT, agitador de café expresso para baristas, agitador de café expresso com 7 agulhas de 0,35 mm, acessório para c",
-  "loja": "AliExpress",
-  "preco": 7.05,
-  "link": "https://pt.aliexpress.com/item/1005013466159415.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "agitador cafe cafe distribuicao ferramentas wdt"
- },
- {
   "data": "2026-12-05",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "304 aco copo inoxidavel isolado portatil"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cappuccino",
+  "titulo": "Cappuccino com Canela Vinni Coffee 1kg",
+  "loja": "Vinni Coffee",
+  "preco": 49.0,
+  "link": "https://vinnicoffee.com.br/produtos/cappuccino-com-canela-vinni-coffee-1kg/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1kg canela cappuccino coffee vinni"
  }
 ]
