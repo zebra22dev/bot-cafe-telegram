@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-22",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "YWDL",
-  "titulo": "YWDL Jarra de Leite Cerâmica 50/100/220ML, Jarra de Café Espresso, Copo de Molho para Cozinha, Jarra de Servir Branca, Copo de Leite Resistente ao Cal",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005012156231689.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "100 50 ceramica jarra leite ywdl"
- },
- {
   "data": "2026-11-14",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Bico",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "12 cafeteira jarra substituicao vidro xicaras"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Pote",
+  "titulo": "Pote de Vidro Portátil 130ml para Armazenamento de Grãos de Café, Compatível com Moedor C40, Lata de Vidro Hermética, Recipiente para Pó de Café",
+  "loja": "AliExpress",
+  "preco": 12.03,
+  "link": "https://pt.aliexpress.com/item/1005011782928161.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "130ml armazenamento graos portatil pote vidro"
  }
 ]
