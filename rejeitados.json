@@ -2,18 +2,6 @@
  {
   "data": "2026-11-14",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Metal",
-  "titulo": "Prensa de Metal para Tabaco e Ervas, Compressor de Alumínio, Moedor de Especiarias, Triturador Manual, Acessórios para Fumar",
-  "loja": "AliExpress",
-  "preco": 10.99,
-  "link": "https://pt.aliexpress.com/item/1005011947303428.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aluminio compressor ervas metal prensa tabaco"
- },
- {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Medidor",
   "titulo": "Copo Medidor de Vidro para Espresso YWDL 120ml com Cabo de Madeira, Jarra Hexagonal para Leite, Suprimentos para Café, Copo para Molho, Jarra de Servi",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "51 58 cafe mm po ventosa"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Nórdica",
+  "titulo": "Garrafa Térmica Nórdica 1L Preta Café Quente",
+  "loja": "Amazon",
+  "preco": 24.9,
+  "link": "https://www.promobit.com.br/oferta/garrafa-termica-nordica-1l-preta-cafe-quente-3297924/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1l cafe garrafa nordica quente termica"
  }
 ]
