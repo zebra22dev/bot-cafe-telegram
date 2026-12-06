@@ -2,18 +2,6 @@
  {
   "data": "2026-11-14",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "WTD",
-  "titulo": "Mini ferramentas WTD, agulhas de aço inoxidável, agitador de pó de café expresso, distribuidor, ferramentas para nivelar, acessórios para baristas e p",
-  "loja": "AliExpress",
-  "preco": 20.36,
-  "link": "https://pt.aliexpress.com/item/1005013585976779.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco agulhas ferramentas inoxidavel mini wtd"
- },
- {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Espumar",
   "titulo": "Jarra para Espumar Leite 600/900ML com Escala Precisa, Alça com Padrão de Madeira, Bico Anti-Gotejamento, Aço Inoxidável, para Café Latte, Utensílio d",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "balanca balanca cozinha cozinha digital funcao"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Filtro 1 unidade de filtro de resina para café, para preparo de café por gotejamento (pour over), para baristas, 1-4 xícaras, suporte para papel de fi",
+  "loja": "AliExpress",
+  "preco": 18.89,
+  "link": "https://pt.aliexpress.com/item/1005013739561746.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe filtro filtro preparo resina unidade"
  }
 ]
