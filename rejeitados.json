@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Tamanho",
-  "titulo": "Balança de café preta Balança eletrônica de alta precisão Tamanho da palma Balança de café expresso inteligente recarregável com temporizador 3 modos ",
-  "loja": "AliExpress",
-  "preco": 79.75,
-  "link": "https://pt.aliexpress.com/item/1005010559886189.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "alta balanca balanca cafe eletronica precisao"
- },
- {
   "data": "2026-11-20",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Flick",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe compactador es601 espresso maquina tapete"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "KANONE",
+  "titulo": "KANONE Ferramenta de Distribuição WDT Rotativa para Café, Agulha Distribuidora e Misturadora de Pó de Café para Portafiltro de Espresso 51/58, Acessór",
+  "loja": "AliExpress",
+  "preco": 98.59,
+  "link": "https://pt.aliexpress.com/item/1005013751006209.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe distribuicao ferramenta kanone rotativa wdt"
  }
 ]
