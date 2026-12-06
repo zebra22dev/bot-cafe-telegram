@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Espumar",
-  "titulo": "Jarra Mini de 12.5/30ml para Espumar Leite de Café, Jarra de Medição em Aço Inoxidável para Latte Art",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005010795612089.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "12 30ml espumar jarra leite mini"
- },
- {
   "data": "2026-11-20",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Listrado",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe filtro fundo porta sem unidades"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Leite Jarra para espumar leite para café, jarra para espumar leite para latte art, jarra de medição em aço inoxidável, pote, acessório para café",
+  "loja": "AliExpress",
+  "preco": 22.81,
+  "link": "https://pt.aliexpress.com/item/1005013752198205.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe espumar jarra jarra leite leite"
  }
 ]
