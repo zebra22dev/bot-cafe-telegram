@@ -2,18 +2,6 @@
  {
   "data": "2026-11-14",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Anycúbico",
-  "titulo": "Anycúbico impressora 3d pla filamento multicolorido 1.75mm 1kg/rolo material consumível de borracha plástica para impressora 3d fdm kobra",
-  "loja": "AliExpress",
-  "preco": 71.25,
-  "link": "https://pt.aliexpress.com/item/1005007175412873.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "3d anycubico filamento impressora multicolorido pla"
- },
- {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "WTD",
   "titulo": "Mini ferramentas WTD, agulhas de aço inoxidável, agitador de pó de café expresso, distribuidor, ferramentas para nivelar, acessórios para baristas e p",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "500 cafe garrafa isolamento premium termica"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "LCD",
+  "titulo": "Balança de cozinha, balança digital de cozinha com função de tara, balança eletrônica para preparação de café, ecrã de aço inoxidável com visor LCD.",
+  "loja": "AliExpress",
+  "preco": 22.79,
+  "link": "https://pt.aliexpress.com/item/1005013306747043.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "balanca balanca cozinha cozinha digital funcao"
  }
 ]
