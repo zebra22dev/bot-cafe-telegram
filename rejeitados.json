@@ -2,30 +2,6 @@
  {
   "data": "2026-11-14",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Bico",
-  "titulo": "Jarra de Leite Mini em Aço Inoxidável 304 com Bico Fino para Latte Art, Utensílio de Café, Decoração de Bar, Uso em Cafeterias e Restaurantes",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005013283778862.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "304 aco inoxidavel jarra leite mini"
- },
- {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Absar",
-  "titulo": "Al Absar Shahoor Eau De Parfum Unissex Intense - Café Rico Amaretto Doce e Notas Quentes de Baunilha",
-  "loja": "Amazon",
-  "preco": 162.35,
-  "link": "https://www.promobit.com.br/oferta/al-absar-shahoor-eau-de-parfum-unissex-intense-cafe-rico-amaretto-doce-e-notas-quentes-de-baunilha-3213260/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "absar al eau parfum shahoor unissex"
- },
- {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Ferramentas",
   "titulo": "Ferramentas de distribuição de café WDT, agitador de café expresso para baristas, agitador de café expresso com 7 agulhas de 0,35 mm, acessório para c",
   "loja": "AliExpress",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "130ml armazenamento graos portatil pote vidro"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Garrafa térmica de aço inoxidável de 800/1000 ml, com design à prova de vazamentos e alça portátil para facilitar o transporte, ideal para desportos.",
+  "loja": "AliExpress",
+  "preco": 37.2,
+  "link": "https://pt.aliexpress.com/item/1005013579126370.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1000 800 aco garrafa inoxidavel termica"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Impressa",
+  "titulo": "Copo Isolado Portátil de Aço Inoxidável 304, Garrafa de Água Impressa de Dupla Parede, Mini Copo à Prova de Vazamentos para Casa e Escritório",
+  "loja": "AliExpress",
+  "preco": 27.25,
+  "link": "https://pt.aliexpress.com/item/1005012699271150.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "304 aco copo inoxidavel isolado portatil"
  }
 ]
