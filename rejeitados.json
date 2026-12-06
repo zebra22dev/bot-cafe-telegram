@@ -2,18 +2,6 @@
  {
   "data": "2026-11-14",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Espumar",
-  "titulo": "Jarra para Espumar Leite 600/900ML com Escala Precisa, Alça com Padrão de Madeira, Bico Anti-Gotejamento, Aço Inoxidável, para Café Latte, Utensílio d",
-  "loja": "AliExpress",
-  "preco": 41.27,
-  "link": "https://pt.aliexpress.com/item/1005007431978422.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "600 900ml escala espumar jarra leite"
- },
- {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Metal",
   "titulo": "Prensa de Metal para Tabaco e Ervas, Compressor de Alumínio, Moedor de Especiarias, Triturador Manual, Acessórios para Fumar",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe filtro filtro preparo resina unidade"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ventosa",
+  "titulo": "Ventosa para pó de café 51/58 mm, ultra silenciosa, universal para retirada de pó, acessório elegante para bar de café, acessórios domésticos para caf",
+  "loja": "AliExpress",
+  "preco": 24.8,
+  "link": "https://pt.aliexpress.com/item/1005013753192151.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 58 cafe mm po ventosa"
  }
 ]
