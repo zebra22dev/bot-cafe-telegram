@@ -2,18 +2,6 @@
  {
   "data": "2026-11-15",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Precisão",
-  "titulo": "Balança Digital Precisão Cozinha 1g A 10kg Promoção",
-  "loja": "AliExpress",
-  "preco": 7.6,
-  "link": "https://pt.aliexpress.com/item/1005012911585811.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "10kg 1g balanca cozinha digital precisao"
- },
- {
-  "data": "2026-11-15",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Estilo",
   "titulo": "CAFETEIRA ELÉTRICA INOX 🔥 Estilo e função manter aquecido!",
   "loja": "Telegram @pechinchou",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "650ml excelente garrafa lyor preco termica"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Pinkah",
+  "titulo": "Garrafa Termica Pinkah 800ml com Alca",
+  "loja": "Amazon",
+  "preco": 26.0,
+  "link": "https://www.promobit.com.br/oferta/garrafa-termica-pinkah-800ml-com-alca-3301538/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "800ml alca garrafa pinkah termica"
  }
 ]
