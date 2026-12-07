@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-15",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Jarra para espumar leite para café, 350/600 ml, em aço inoxidável 304, com bico graduado, para preparar café com leite e espuma.",
-  "loja": "AliExpress",
-  "preco": 12.4,
-  "link": "https://pt.aliexpress.com/item/1005013584664193.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "350 600 cafe espumar jarra leite"
- },
- {
   "data": "2026-11-14",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Pacote",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aromatizados cafes moido os todos torrado"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ferramenta",
+  "titulo": "Ferramenta de adsorção tipo pressão para pucks de café com tela magnética, atrator de rede de distribuição secundária de café, ferramentas de extração",
+  "loja": "AliExpress",
+  "preco": 14.79,
+  "link": "https://pt.aliexpress.com/item/1005013731661935.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "adsorcao cafe ferramenta pressao pucks tipo"
  }
 ]
