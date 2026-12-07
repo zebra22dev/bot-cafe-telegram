@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Gaw",
-  "titulo": "Gaw Sports Garrafa Térmica Inox 500 Ml Verde",
-  "loja": "Mercado Livre",
-  "preco": 24.0,
-  "link": "https://www.promobit.com.br/oferta/gaw-sports-garrafa-termica-inox-500-ml-verde-3214161/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "500 garrafa gaw ml sports termica"
- },
- {
-  "data": "2026-11-14",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Servidor de café de vidro 600ml, reutilizável, chá gelado, bebida, gotejamento, pote de acampamento doméstico, acessórios para bebidas",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005007460635476.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "600ml cafe cha reutilizavel servidor vidro"
- },
- {
   "data": "2026-11-15",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Pires",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "51 54 58mm cafe tela tela"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ferramenta",
+  "titulo": "Ferramenta de Agitar Café em Pó, Distribuição Espresso, Ferramenta WDT, Filtro Portátil, 21 Agulhas, 51mm, 54mm, 58mm",
+  "loja": "AliExpress",
+  "preco": 44.77,
+  "link": "https://pt.aliexpress.com/item/1005005914222316.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agitar cafe distribuicao espresso ferramenta po"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "180ml alça de madeira copo de medição de café expresso de vidro copo de extração de café com escala resistência de alta temperatura jarro de leite med",
+  "loja": "AliExpress",
+  "preco": 9.63,
+  "link": "https://pt.aliexpress.com/item/1005007540276092.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "180ml alca cafe copo madeira medicao"
  }
 ]
