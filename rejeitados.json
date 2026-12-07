@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-15",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Balança chá precisão Balança eletrônica para chá com padrão de casca de tartaruga, tela sensível ao toque, bateria de longa duração, balança para café",
-  "loja": "AliExpress",
-  "preco": 36.38,
-  "link": "https://pt.aliexpress.com/item/1005011892620920.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "balanca balanca cha cha eletronica precisao"
- },
- {
   "data": "2026-12-04",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco escala espumar inoxidavel jarra leite"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de espuma de leite de 12/20 onças com display de temperatura, jarra de espuma de leite de aço inoxidável, copo para latte art barista",
+  "loja": "AliExpress",
+  "preco": 23.74,
+  "link": "https://pt.aliexpress.com/item/1005006592388954.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "12 20 espuma jarra leite oncas"
  }
 ]
