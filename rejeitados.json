@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-15",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Espumar",
-  "titulo": "Jarra de Aço Inoxidável para Espumar Leite 100/150/200ml, Jarra para Espumar Leite para Café, Jarra para Latte, Ferramenta de Barista para Espresso co",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005013567806397.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "100 aco espumar inoxidavel jarra leite"
- },
- {
   "data": "2026-12-04",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Aquece",
@@ -2676,14 +2664,14 @@
   "chave": "58 alta cafe copo dosador precisao"
  },
  {
-  "data": "2026-11-30",
+  "data": "2026-12-07",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Moedor de café manual com mós de cerâmica, manivela ajustável, moedor portátil de grãos de café para espresso, prensa francesa e ferramentas para bari",
   "loja": "AliExpress",
-  "preco": 35.89,
+  "preco": 29.6,
   "link": "https://pt.aliexpress.com/item/1005013631492656.html",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "cafe ceramica manivela manual moedor mos"
  },
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "1g 3kg cozinha digital gramas peso"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Magnética",
+  "titulo": "Distribuidor Magnética WDT Ferramentas AliKisscafe WDT, Distribuidor de Agulhas Rotativas de 51mm, 54mm, 58mm para Espresso, Acessórios para Cafeteira",
+  "loja": "AliExpress",
+  "preco": 86.9,
+  "link": "https://pt.aliexpress.com/item/1005011534714498.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "alikisscafe distribuidor ferramentas magnetica wdt wdt"
  }
 ]
