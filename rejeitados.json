@@ -2,18 +2,6 @@
  {
   "data": "2026-11-15",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Sem",
-  "titulo": "Filtro de Café Sem Fundo de 51mm, Acessórios para Máquina de Café, Suporte para Cesto com Alça Oca, Compatível com Homix Saachi Qster",
-  "loja": "AliExpress",
-  "preco": 24.89,
-  "link": "https://pt.aliexpress.com/item/4000992818286.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "51mm acessorios cafe filtro fundo sem"
- },
- {
-  "data": "2026-11-15",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "51mm 2 orelhas café bico duplo portátil 2 copos para delonghi ec200 ec221 ec0310 ec330 ec152 acessórios de café expresso ferramenta barista",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "660ml garrafa kouda ladakh lavanda termica"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Carneiri",
+  "titulo": "Cafeteira Italiana Inox Carneiri para 6 Xícaras",
+  "loja": "Mercado Livre",
+  "preco": 43.99,
+  "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-inox-carneiri-para-6-xicaras-3206620/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafeteira carneiri italiana xicaras"
  }
 ]
