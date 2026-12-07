@@ -2,18 +2,6 @@
  {
   "data": "2026-11-15",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Reutilizável",
-  "titulo": "Filtro De Café Inox Reutilizável",
-  "loja": "Aliexpress",
-  "preco": 4.99,
-  "link": "https://www.promobit.com.br/oferta/filtro-de-cafe-inox-reutilizavel-3215394/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe filtro reutilizavel"
- },
- {
-  "data": "2026-11-15",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Tampa",
   "titulo": "Chaleira Inox 2L com Tampa Segurança",
   "loja": "Amazon",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "almofariz conjunto cozinha pilao resina utensilios"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "COMBO",
+  "titulo": "COMBO PRO SEU CAFÉ DA MANHÃ ☕",
+  "loja": "Telegram @pechinchou",
+  "preco": 23.75,
+  "link": "https://pechin.co/p/61740-161997",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe combo manha pro seu"
  }
 ]
