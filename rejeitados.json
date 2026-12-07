@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-04",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Aço inoxidável café em pó tamper espresso pó agitador distribuidor nivelador café mexendo ferramenta de cozinha acessórios barista",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005010253687779.html",
-  "vezes": 4,
-  "novo": false,
-  "chave": "aco cafe espresso inoxidavel po tamper"
- },
- {
   "data": "2026-11-15",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "12 20 espuma jarra leite oncas"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Compactador",
+  "titulo": "Distribuidor e Compactador de Café 51/53/58mm, Nivelador de Café de Cabeça Dupla, Profundidade Ajustável - Compactadores de Espresso Angulares e Plano",
+  "loja": "AliExpress",
+  "preco": 39.37,
+  "link": "https://pt.aliexpress.com/item/1005012575976691.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 53 58mm cafe compactador distribuidor"
  }
 ]
