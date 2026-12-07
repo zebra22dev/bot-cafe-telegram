@@ -2,18 +2,6 @@
  {
   "data": "2026-11-15",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "PRA",
-  "titulo": "💥 CAFETEIRA EXPRESSO PRA QUEM CURTE",
-  "loja": "Telegram @ofertasdodia",
-  "preco": 14.0,
-  "link": "https://cupom.cc/etGGOUmI",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafeteira curte expresso pra quem"
- },
- {
-  "data": "2026-11-15",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Cesta",
   "titulo": "Cesta de filtro de café de aço inoxidável, 51mm 54mm 58mm, tigela de pó de café, alça de café, sem fundo, universal, tigela de pó de café",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "alca alerta assobio chaleira mimo style"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Display",
+  "titulo": "💥 Copo Térmico Inox Garrafa Café Com Display Digital Temperatura",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 32.0,
+  "link": "https://meli.la/1wZyFEW",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe copo digital display garrafa termico"
  }
 ]
