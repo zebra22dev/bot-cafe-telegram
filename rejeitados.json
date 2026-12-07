@@ -2,18 +2,6 @@
  {
   "data": "2026-11-15",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "51/53/54/58mm café bottomless portaffiter rack de parede de aço inoxidável suporte de filtro inferior máquina de café expresso alça rack",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005006238256909.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "51 53 54 58mm bottomless cafe"
- },
- {
-  "data": "2026-11-15",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Areia",
   "titulo": "💥 Areia 4Kg Biodegradável Kadi Grãos Finos para Gatos",
   "loja": "Telegram @ofertasdodia",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "balanca digital espresso htmck recarregavel usb"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Prensa de café expresso com mola, 51/53/58 mm, prensa de café expresso com pressão constante de 30 lbs, base de alumínio.",
+  "loja": "AliExpress",
+  "preco": 15.04,
+  "link": "https://pt.aliexpress.com/item/1005013579479336.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 53 cafe expresso mola prensa"
  }
 ]
