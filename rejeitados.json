@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-04",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Aquece",
-  "titulo": "Chaleira Elétrica Inox 1,8L 1000W ou 1200W Desligamento Automático - Bule Jarra Cafeteira Elétrica Aquece Água Rápido",
-  "loja": "Shopee",
-  "preco": 35.12,
-  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-18l-1000w-ou-1200w-desligamento-automatico-bule-jarra-cafeteira-eletrica-aquece-agua-rapido-3282839/",
-  "vezes": 7,
-  "novo": false,
-  "chave": "1000w 1200w 8l chaleira eletrica ou"
- },
- {
   "data": "2026-11-30",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Acessórios",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "alikisscafe distribuidor ferramentas magnetica wdt wdt"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agitador",
+  "titulo": "Agitador de café expresso, agulha com 8 agulhas, suporte de absorção magnética, ferramentas de distribuição de agitação de café barista com suporte",
+  "loja": "AliExpress",
+  "preco": 37.04,
+  "link": "https://pt.aliexpress.com/item/1005008500772160.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agitador agulha agulhas cafe expresso suporte"
  }
 ]
