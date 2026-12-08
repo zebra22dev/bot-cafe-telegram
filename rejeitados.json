@@ -3,18 +3,6 @@
   "data": "2026-11-17",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
-  "titulo": "12oz copo de casca de ovo garrafa térmica de aço inoxidável portátil copos de café garrafa de água viagem escritório doméstico escola ferramentas bebe",
-  "loja": "AliExpress",
-  "preco": 23.1,
-  "link": "https://pt.aliexpress.com/item/1005008066128351.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "12oz casca copo garrafa ovo termica"
- },
- {
-  "data": "2026-11-17",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
   "titulo": "Copo de água com tema de anime, para mulheres e homens, design adorável, ideal para café da manhã, leite ou café, feito de aço inoxidável, garrafa par",
   "loja": "AliExpress",
   "preco": 20.98,
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco espessa espumar inoxidavel jarra leite"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Alça",
+  "titulo": "Copo Térmico com Alça e Canudo de Aço Inoxidável 1200ml Garrafa de Agua, Cafe, Cerveja, Refrigerantes, Sucos, mantem a bebidas frias ou quentes (P",
+  "loja": "Amazon",
+  "preco": 35.9,
+  "link": "https://www.promobit.com.br/oferta/copo-termico-com-alca-e-canudo-de-aco-inoxidavel-1200ml-garrafa-de-agua-cafe-cerveja-refrigerantes-sucos-mantem-a-bebidas-frias-ou-quentes-p-3306273/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco alca canudo copo inoxidavel termico"
  }
 ]
