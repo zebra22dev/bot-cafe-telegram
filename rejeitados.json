@@ -3,18 +3,6 @@
   "data": "2026-11-17",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
-  "titulo": "Garrafa de água kawaii para café, suco, chá, copo fofo, copos de plástico com tampa de palha, portátil, reutilizável, garrafa para beber sem bpa",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005004017071642.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "agua cafe cha garrafa kawaii suco"
- },
- {
-  "data": "2026-11-17",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
   "titulo": "12oz copo de casca de ovo garrafa térmica de aço inoxidável portátil copos de café garrafa de água viagem escritório doméstico escola ferramentas bebe",
   "loja": "AliExpress",
   "preco": 23.1,
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco copo garrafa inoxidavel mini termico"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de aço inoxidável espessa para espumar leite, jarra de café para latte art com tampa, para uso doméstico, 1000 ml",
+  "loja": "AliExpress",
+  "preco": 156.59,
+  "link": "https://pt.aliexpress.com/item/1005013742840108.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco espessa espumar inoxidavel jarra leite"
  }
 ]
