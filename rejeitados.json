@@ -2,18 +2,6 @@
  {
   "data": "2026-11-17",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Plástica",
-  "titulo": "Garrafa de Água Plástica de 500ml à Prova de Vazamentos, Copo Portátil para Água, Café, Chá, Leite, Suco com Filtro, Copo Portátil para Estudantes",
-  "loja": "AliExpress",
-  "preco": 19.46,
-  "link": "https://pt.aliexpress.com/item/1005012483912383.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "500ml agua garrafa plastica prova vazamentos"
- },
- {
-  "data": "2026-11-17",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "500/850ml bonito pérola leite chá palha garrafa de água de plástico com tampa de copo copos de café bolha à prova de gota grande capacidade drinkware",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco cafeteira gianxi gooseneck inoxidavel pendurado"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Base",
+  "titulo": "Chaleira Elétrica Inox 1,8l 110v Premium Aquecimento Rápido Desligamento Automático Base Giratória 360 Alça Ergonômica Segura Chá Café",
+  "loja": "Amazon",
+  "preco": 30.38,
+  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-18l-110v-premium-aquecimento-rapido-desligamento-automatico-base-giratoria-360-alca-ergonomica-segura-cha-cafe-3305976/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "8l aquecimento chaleira eletrica premium rapido"
  }
 ]
