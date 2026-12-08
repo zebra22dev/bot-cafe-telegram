@@ -1,53 +1,5 @@
 [
  {
-  "data": "2026-11-17",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Tampers",
-  "titulo": "Nivelador de café ajustável, Espresso Pó Distribuidor, Café em pó Tampers, Ferramenta Espresso Maker, 51mm, 53mm, 58mm",
-  "loja": "AliExpress",
-  "preco": 22.53,
-  "link": "https://pt.aliexpress.com/item/1005007503783410.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "ajustavel cafe distribuidor espresso nivelador po"
- },
- {
-  "data": "2026-11-26",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Balança eletrônica de cozimento de pastelaria de alta precisão, cozinha doméstica, pequena balança de cozimento de alimentos, 10kg/1g, pesagem precisa",
-  "loja": "AliExpress",
-  "preco": 21.98,
-  "link": "https://pt.aliexpress.com/item/1005012308586327.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "alta balanca cozimento eletronica pastelaria precisao"
- },
- {
-  "data": "2026-11-17",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "CC11",
-  "titulo": "CC11 vau12.5/30ml jarro de espuma de leite de café latte arte jarro de espuma de leite jarro de medição de aço inoxidável pote de café accessorie",
-  "loja": "AliExpress",
-  "preco": 12.53,
-  "link": "https://pt.aliexpress.com/item/1005010429422285.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "30ml cc11 espuma jarro leite vau12"
- },
- {
-  "data": "2026-11-17",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Vinni",
-  "titulo": "Café Premium Vinni Coffee em Grãos 1kg",
-  "loja": "Vinni Coffee",
-  "preco": 89.0,
-  "link": "https://vinnicoffee.com.br/produtos/cafe-premium-vinni-coffee-em-graos-1kg/?entry_path=category",
-  "vezes": 1,
-  "novo": false,
-  "chave": "1kg cafe coffee graos premium vinni"
- },
- {
   "data": "2026-11-20",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Despeje",
@@ -4798,5 +4750,53 @@
   "vezes": 1,
   "novo": true,
   "chave": "350 600ml aco cafe chaleira filtro"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Inteligente",
+  "titulo": "Garrafa Térmica Inox Inteligente – Sensor Digital de Temperatura LED",
+  "loja": "AliExpress",
+  "preco": 18.19,
+  "link": "https://pt.aliexpress.com/item/1005012963022461.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "digital garrafa inteligente sensor temperatura termica"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "1pc copo de vácuo com tampa garrafa de água portátil de aço inoxidável com alça deslumbrante copo isolado alça tote 20/30oz",
+  "loja": "AliExpress",
+  "preco": 50.19,
+  "link": "https://pt.aliexpress.com/item/1005007018052502.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1pc agua copo garrafa tampa vacuo"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cute",
+  "titulo": "Mini Cute Coffee Vacuum Flasks, garrafa térmica de aço inoxidável, Travel Drink Water Garrafa, Thermoses Copos e Canecas, 350ml",
+  "loja": "AliExpress",
+  "preco": 41.44,
+  "link": "https://pt.aliexpress.com/item/1005007370880021.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "coffee cute flasks garrafa mini vacuum"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Copo térmico diamante com alça 40oz 304 aço inoxidável vácuo café isolado garrafa portátil frascos de carro copo de gelo",
+  "loja": "AliExpress",
+  "preco": 60.9,
+  "link": "https://pt.aliexpress.com/item/1005013158476824.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "304 40oz alca copo diamante termico"
  }
 ]
