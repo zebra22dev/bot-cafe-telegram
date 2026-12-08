@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-20",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Despeje",
-  "titulo": "Despeje sobre cafeteira, servidor de café de vidro borosilicato com tampa de vidro, gotejador de café para casa café restaurante,",
-  "loja": "AliExpress",
-  "preco": 8.7,
-  "link": "https://pt.aliexpress.com/item/1005010666007052.html",
-  "vezes": 3,
-  "novo": false,
-  "chave": "cafe cafeteira despeje servidor sobre vidro"
- },
- {
   "data": "2026-11-17",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "304 40oz alca copo diamante termico"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Chá",
+  "titulo": "💥 Chaleira Elétrica Jarra 1.8L Café Chá Inox 220v",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 30.95,
+  "link": "https://s.shopee.com.br/BVzKK0WQj?lp=aff",
+  "vezes": 1,
+  "novo": true,
+  "chave": "8l cafe cha chaleira eletrica jarra"
  }
 ]
