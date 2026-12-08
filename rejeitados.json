@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-28",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Espuma",
-  "titulo": "【W】Jarra de Espuma de Aço Inoxidável 350ml/600ml para Espresso, Cappuccino e Café com Leite",
-  "loja": "AliExpress",
-  "preco": 8.72,
-  "link": "https://pt.aliexpress.com/item/1005012706416206.html",
-  "vezes": 4,
-  "novo": false,
-  "chave": "350ml 600ml aco espuma inoxidavel wjarra"
- },
- {
   "data": "2026-11-17",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Plástica",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "51 53 58 cafe compactador expresso"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "GIANXI-Cafeteira",
+  "titulo": "GIANXI-Cafeteira de aço inoxidável Gooseneck, Pendurado Ear Drip Spout Pot, Chaleira de chá com alça, Drop Shipping",
+  "loja": "AliExpress",
+  "preco": 34.32,
+  "link": "https://pt.aliexpress.com/item/1005005250848199.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco cafeteira gianxi gooseneck inoxidavel pendurado"
  }
 ]
