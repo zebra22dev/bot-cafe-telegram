@@ -2,18 +2,6 @@
  {
   "data": "2026-11-17",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Garrafa de água de plástico simples 355/473ml, com canudo, filtro de chá, copo de café transparente, escritório, leite matcha, copo de bebida, copos d",
-  "loja": "AliExpress",
-  "preco": 24.73,
-  "link": "https://pt.aliexpress.com/item/1005008741818557.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "355 473ml agua garrafa plastico simples"
- },
- {
-  "data": "2026-11-17",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Coreia",
   "titulo": "Coreia simples gelo americano xícara de café tritan garrafa de água de plástico para mulheres copo de café transparente escritório leite matcha chá be",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe espumar espumar jarra jarra leite"
+ },
+ {
+  "data": "2026-12-09",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Chaleira Elétrica Térmica Inox 1.8 Litros 110v",
+  "loja": "Amazon",
+  "preco": 30.0,
+  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-termica-inox-18-litros-110v-3306966/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "chaleira eletrica litros termica"
  }
 ]
