@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-17",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Coreia",
-  "titulo": "Coreia simples gelo americano xícara de café tritan garrafa de água de plástico para mulheres copo de café transparente escritório leite matcha chá be",
-  "loja": "AliExpress",
-  "preco": 31.57,
-  "link": "https://pt.aliexpress.com/item/1005008737283568.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "americano cafe coreia gelo simples xicara"
- },
- {
   "data": "2026-11-18",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "chaleira eletrica litros termica"
+ },
+ {
+  "data": "2026-12-09",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Carregador",
+  "titulo": "Carregador rápido Type C Para APPLE Original PD-40W Type C Carregador rápido para iPhone 17 16 15 14 13 12 Pro Max Samsung Xiaomi Carregamento Rápido ",
+  "loja": "AliExpress",
+  "preco": 24.86,
+  "link": "https://pt.aliexpress.com/item/1005012428236824.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "apple carregador original pd rapido type"
  }
 ]
