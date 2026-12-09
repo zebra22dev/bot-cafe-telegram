@@ -2,18 +2,6 @@
  {
   "data": "2026-11-18",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Utensílios",
-  "titulo": "Conjunto de Utensílios de Silicone para Cozinha com 6 Peças, Espátula de Creme, Espátula, Pincel de Óleo, Conjunto de Espátulas de Medição, Ferramenta",
-  "loja": "AliExpress",
-  "preco": 5.99,
-  "link": "https://pt.aliexpress.com/item/1005010254182888.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "conjunto cozinha espatula pecas silicone utensilios"
- },
- {
-  "data": "2026-11-18",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Escova",
   "titulo": "Escova de limpeza de café moedor manual profissional máquina de café escova poderosa soprando balão para moedor de café",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "cafe farelo limpa manha mesa sem"
+ },
+ {
+  "data": "2026-12-09",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Pinkah",
+  "titulo": "Garrafa Térmica Pinkah, Aço Inox, 600ml",
+  "loja": "Amazon",
+  "preco": 30.0,
+  "link": "https://www.promobit.com.br/oferta/garrafa-termica-pinkah-aco-inox-600ml-3307929/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "600ml aco garrafa pinkah termica"
  }
 ]
