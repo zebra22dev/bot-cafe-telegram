@@ -2,18 +2,6 @@
  {
   "data": "2026-11-17",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Formato",
-  "titulo": "Copo Térmico de Aço Inoxidável 12oz (300ml) em Formato de Casca de Ovo, Garrafa Térmica Portátil para Café, Cerveja e Bebidas - 1 Unidade",
-  "loja": "AliExpress",
-  "preco": 20.42,
-  "link": "https://pt.aliexpress.com/item/1005011930711280.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "12oz 300ml aco copo inoxidavel termico"
- },
- {
-  "data": "2026-11-17",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Garrafa de água de plástico simples 355/473ml, com canudo, filtro de chá, copo de café transparente, escritório, leite matcha, copo de bebida, copos d",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "1000ml frio garrafa quente termica viagem"
+ },
+ {
+  "data": "2026-12-09",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra para espumar leite para café, jarra para espumar leite para latte art, jarra de medição em aço inoxidável, pote, acessório para café",
+  "loja": "AliExpress",
+  "preco": 16.33,
+  "link": "https://pt.aliexpress.com/item/1005013752198205.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe espumar espumar jarra jarra leite"
  }
 ]
