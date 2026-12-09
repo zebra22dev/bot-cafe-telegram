@@ -2,18 +2,6 @@
  {
   "data": "2026-11-19",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Suéter",
-  "titulo": "Suéter Masculino Broken Rules Decote Redondo Café",
-  "loja": "Dafiti",
-  "preco": 45.99,
-  "link": "https://www.promobit.com.br/oferta/sueter-masculino-broken-rules-decote-redondo-cafe-3229312/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "broken decote masculino redondo rules sueter"
- },
- {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "100 conjuntos de filtros de café e sacos externos para café, filtros de papel para café em pó com orelhas para pendurar, portáteis, para viagem, armaz",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "acessorios corte disco moedor pacote rebarbas"
+ },
+ {
+  "data": "2026-12-09",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Preparo",
+  "titulo": "Conjunto de Preparo de Café por Gotejamento Manual: Chaleira de Vidro com Bico Gooseneck e Cabo de Madeira, Bico em V, Segura para Fogão, para Barista",
+  "loja": "AliExpress",
+  "preco": 26.5,
+  "link": "https://pt.aliexpress.com/item/1005010387871981.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe conjunto gotejamento manual por preparo"
  }
 ]
