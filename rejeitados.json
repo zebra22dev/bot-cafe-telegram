@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-18",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Escova",
-  "titulo": "Escova de limpeza de café moedor manual profissional máquina de café escova poderosa soprando balão para moedor de café",
-  "loja": "AliExpress",
-  "preco": 7.99,
-  "link": "https://pt.aliexpress.com/item/1005010450741390.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe escova limpeza manual moedor profissional"
- },
- {
   "data": "2026-11-20",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Personalizada",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "600ml aco garrafa pinkah termica"
+ },
+ {
+  "data": "2026-12-09",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Garrafa Térmica 946mL Aço Inoxidável",
+  "loja": "Amazon",
+  "preco": 19.65,
+  "link": "https://www.promobit.com.br/oferta/garrafa-termica-946ml-aco-inoxidavel-3307984/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "946ml aco garrafa inoxidavel termica"
  }
 ]
