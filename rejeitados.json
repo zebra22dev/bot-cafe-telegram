@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-22",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Cremeira",
-  "titulo": "Cafeteira Prensa Francesa Cremeira em Vidro Café Espuma de Leite Chá 350ml",
-  "loja": "AliExpress",
-  "preco": 30.52,
-  "link": "https://pt.aliexpress.com/item/1005012195257963.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "cafe cafeteira cremeira francesa prensa vidro"
- },
- {
   "data": "2026-11-18",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Isolada",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "adulteracao barista cafe cafe estacao estacao"
+ },
+ {
+  "data": "2026-12-09",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Mouse",
+  "titulo": "Mouse pads tapete mesa Mouse pads de couro pu, tapete de mesa para escritório, cor sólida, à prova d'água, antiderrapante, teclado para computador",
+  "loja": "AliExpress",
+  "preco": 12.37,
+  "link": "https://pt.aliexpress.com/item/1005009760662550.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "mesa mouse mouse pads pads tapete"
  }
 ]
