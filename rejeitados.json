@@ -2,18 +2,6 @@
  {
   "data": "2026-11-19",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Tela",
-  "titulo": "Filtro Tela de Puck Sinterizada em Aço Inoxidável 316L, Tela de Filtro para Portafiltro de Espresso, Tela de Chuveiro para Máquina de Café",
-  "loja": "AliExpress",
-  "preco": 24.99,
-  "link": "https://pt.aliexpress.com/item/1005013641386728.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco filtro inoxidavel puck sinterizada tela"
- },
- {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "De Bule de vidro com alça de madeira segura, bule de borossilicato de alta resistência com dupla imersão, filtro de chá floral removível, bule domésti",
   "loja": "AliExpress",
@@ -4578,8 +4566,8 @@
   "titulo": "Chaleira Elétrica Térmica Inox 1.8 Litros 110v",
   "loja": "Amazon",
   "preco": 30.0,
-  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-termica-inox-18-litros-127v-3312324/",
-  "vezes": 2,
+  "link": "https://meli.la/2hV3cW3",
+  "vezes": 3,
   "novo": false,
   "chave": "chaleira eletrica litros termica"
  },
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "chaleira eletrica moderno oliverhome termica"
+ },
+ {
+  "data": "2026-12-10",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "ESSA",
+  "titulo": "ESSA É DE 2 LITROS 😱 Chaleira Elétrica Inox 🔥 PRECINHOO TOP",
+  "loja": "Telegram @pechinchou",
+  "preco": 30.18,
+  "link": "https://pechin.co/131989",
+  "vezes": 1,
+  "novo": true,
+  "chave": "chaleira eletrica essa litros precinhoo top"
  }
 ]
