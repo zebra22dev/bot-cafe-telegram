@@ -2,18 +2,6 @@
  {
   "data": "2026-11-19",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "USB",
-  "titulo": "Balança digital de aço inoxidável, 5 kg/0,1 g, para cozinha, com função de contagem, carregamento USB, ideal para pesar alimentos e para uso em confei",
-  "loja": "AliExpress",
-  "preco": 141.59,
-  "link": "https://pt.aliexpress.com/item/1005013574514485.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco balanca cozinha digital inoxidavel kg"
- },
- {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Tela",
   "titulo": "Filtro Tela de Puck Sinterizada em Aço Inoxidável 316L, Tela de Filtro para Portafiltro de Espresso, Tela de Chuveiro para Máquina de Café",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "cafe garrafa isolamento premium termica termico"
+ },
+ {
+  "data": "2026-12-10",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Moderno",
+  "titulo": "💥 Chaleira Elétrica Térmica Moderno 1.5 L preta e branca 110V/220v OliverHome",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 47.9,
+  "link": "https://s.shopee.com.br/AAJOc9jjYe?lp=aff",
+  "vezes": 1,
+  "novo": true,
+  "chave": "chaleira eletrica moderno oliverhome termica"
  }
 ]
