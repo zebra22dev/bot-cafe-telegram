@@ -2,18 +2,6 @@
  {
   "data": "2026-11-19",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "100 conjuntos de filtros de café e sacos externos para café, filtros de papel para café em pó com orelhas para pendurar, portáteis, para viagem, armaz",
-  "loja": "AliExpress",
-  "preco": 43.09,
-  "link": "https://pt.aliexpress.com/item/1005013624589760.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "100 cafe conjuntos externos filtros sacos"
- },
- {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Vintage",
   "titulo": "Moedor Manual 1PC Moedor de Grãos Vintage com Roda Oscilante, Moedor de Café de Cerâmica com Manivela para Uso Doméstico",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe conjunto gotejamento manual por preparo"
+ },
+ {
+  "data": "2026-12-10",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Especial",
+  "titulo": "Café Especial Torrado e Moído 100% Arábica 250g",
+  "loja": "Amazon",
+  "preco": 16.79,
+  "link": "https://www.promobit.com.br/oferta/cafe-especial-torrado-e-moido-100-arabica-250g-3310056/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "100 arabica cafe especial moido torrado"
  }
 ]
