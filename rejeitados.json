@@ -3,18 +3,6 @@
   "data": "2026-11-19",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
-  "titulo": "De Bule de vidro com alça de madeira segura, bule de borossilicato de alta resistência com dupla imersão, filtro de chá floral removível, bule domésti",
-  "loja": "AliExpress",
-  "preco": 117.59,
-  "link": "https://pt.aliexpress.com/item/1005013584462529.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "alca bule bule madeira segura vidro"
- },
- {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
   "titulo": "Jarra de espuma de leite, 150ml/ 350ml/600ml copo de espuma de leite jarro de aço inoxidável jarro de vapor, leite café cappuccino latte",
   "loja": "AliExpress",
   "preco": 50.64,
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "chaleira eletrica essa litros precinhoo top"
+ },
+ {
+  "data": "2026-12-10",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Especial",
+  "titulo": "Café Especial Bourbon Amarelo (10201) em Grãos 250g",
+  "loja": "Vinni Coffee",
+  "preco": 49.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-especial-bourbon-amarelo-10201-em-graos-250-g/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "10201 amarelo bourbon cafe especial graos"
  }
 ]
