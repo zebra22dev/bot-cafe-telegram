@@ -4724,7 +4724,7 @@
   "preco": 30.0,
   "link": "https://www.promobit.com.br/oferta/garrafa-termica-pinkah-aco-inox-600ml-3307929/",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "600ml aco garrafa pinkah termica"
  },
  {
@@ -4736,7 +4736,7 @@
   "preco": 19.65,
   "link": "https://www.promobit.com.br/oferta/garrafa-termica-946ml-aco-inoxidavel-3307984/",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "946ml aco garrafa inoxidavel termica"
  },
  {
@@ -4748,7 +4748,7 @@
   "preco": 7.95,
   "link": "https://pt.aliexpress.com/item/1005009320316586.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "acessorios corte disco moedor pacote rebarbas"
  },
  {
@@ -4760,7 +4760,7 @@
   "preco": 26.5,
   "link": "https://pt.aliexpress.com/item/1005010387871981.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe conjunto gotejamento manual por preparo"
  },
  {
@@ -4772,7 +4772,7 @@
   "preco": 16.79,
   "link": "https://www.promobit.com.br/oferta/cafe-especial-torrado-e-moido-100-arabica-250g-3310056/",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "100 arabica cafe especial moido torrado"
  },
  {
@@ -4784,7 +4784,7 @@
   "preco": 38.0,
   "link": "https://meli.la/2t3uwLk",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "1500w 8l automatica chaleira eletrica"
  },
  {
@@ -4796,7 +4796,7 @@
   "preco": 36.75,
   "link": "https://pt.aliexpress.com/item/1005012785467550.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe garrafa isolamento premium termica termico"
  }
 ]
