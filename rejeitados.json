@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Jarra de espuma de leite, 150ml/ 350ml/600ml copo de espuma de leite jarro de aço inoxidável jarro de vapor, leite café cappuccino latte",
-  "loja": "AliExpress",
-  "preco": 50.64,
-  "link": "https://pt.aliexpress.com/item/1005009881502193.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "150ml 350ml 600ml espuma jarra leite"
- },
- {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "10201 amarelo bourbon cafe especial graos"
+ },
+ {
+  "data": "2026-12-11",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "KIVY",
+  "titulo": "KIVY Conjunto de copos de cappuccino [4 x 227 g] - Conjunto de copos de cappuccino de parede grossa para arte com leite - Xícaras de café de cappuccin",
+  "loja": "Telegram @cupons",
+  "preco": 96.0,
+  "link": "https://link.amazon/B07q3fV8d",
+  "vezes": 2,
+  "novo": true,
+  "chave": "227 cappuccino conjunto conjunto copos kivy"
  }
 ]
