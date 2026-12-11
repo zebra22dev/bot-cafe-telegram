@@ -2,18 +2,6 @@
  {
   "data": "2026-11-19",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "24mm/30mm/40mm calcadeira de aço inoxidável de cápsula de café reutilizável ferramentas de cozinha espresso em pó martelo pressionando",
-  "loja": "AliExpress",
-  "preco": 7.85,
-  "link": "https://pt.aliexpress.com/item/1005010329993234.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "24mm 30mm 40mm aco calcadeira inoxidavel"
- },
- {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Kubb",
   "titulo": "Garrafa Térmica 950ml Kubb Aço Inox Personalizada Protetor",
   "loja": "Mercado Livre",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco casa chaleira escritorio inoxidavel restaurante"
+ },
+ {
+  "data": "2026-12-11",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Tradicional",
+  "titulo": "Café Tradicional Bom Jesus, 500g",
+  "loja": "Amazon",
+  "preco": 16.06,
+  "link": "https://www.promobit.com.br/oferta/cafe-tradicional-bom-jesus-500g-3316239/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "500g bom cafe jesus tradicional"
  }
 ]
