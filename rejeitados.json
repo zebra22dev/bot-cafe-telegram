@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Kubb",
-  "titulo": "Garrafa Térmica 950ml Kubb Aço Inox Personalizada Protetor",
-  "loja": "Mercado Livre",
-  "preco": 43.33,
-  "link": "https://www.promobit.com.br/oferta/garrafa-termica-950ml-kubb-aco-inox-personalizada-protetor-3231922/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "950ml aco garrafa kubb personalizada termica"
- },
- {
   "data": "2026-12-03",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Jarro",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "500g bom cafe jesus tradicional"
+ },
+ {
+  "data": "2026-12-11",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Estampado",
+  "titulo": "💥 Garrafa Térmica aço inox Copo Estampado térmica estilo Lata com alça 600ML",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 36.98,
+  "link": "https://s.shopee.com.br/2qWpzxsVdC?lp=aff",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco copo estampado garrafa termica termica"
  }
 ]
