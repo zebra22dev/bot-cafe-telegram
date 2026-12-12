@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-19",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Espumar",
-  "titulo": "Jarra de Aço Inoxidável para Espumar Leite, Ecológica, Sem Odor, com Marcas de Medição Internas para Preparar Cappuccino e Latte",
-  "loja": "AliExpress",
-  "preco": 6.99,
-  "link": "https://pt.aliexpress.com/item/1005013272631368.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco ecologica espumar inoxidavel jarra leite"
- },
- {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Cozinha",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "cafe cafe coffee pacote qualidade vale"
+ },
+ {
+  "data": "2026-12-12",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Cafeteira Italiana Aço Inox 12 Xicaras 600ml Café Expresso",
+  "loja": "Amazon",
+  "preco": 10.0,
+  "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-aco-inox-12-xicaras-600ml-cafe-expresso-3318596/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "12 600ml aco cafeteira italiana xicaras"
  }
 ]
