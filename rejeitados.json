@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-03",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Jarro",
-  "titulo": "Jarro De Leite De Aço Inoxidável, Jarro De Espuma, Espresso Milk Frother, Copo De Creme, Café Latte, Acessórios De Cozinha",
-  "loja": "AliExpress",
-  "preco": 38.62,
-  "link": "https://pt.aliexpress.com/item/4001217549797.html",
-  "vezes": 3,
-  "novo": false,
-  "chave": "aco espuma inoxidavel jarro jarro leite"
- },
- {
   "data": "2026-12-02",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Jarro",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco copo estampado garrafa termica termica"
+ },
+ {
+  "data": "2026-12-12",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cozinha",
+  "titulo": "Balança Digital de Cozinha 10kg com Display LCD em Aço Inoxidável para Café, Joias, Alimentos, Lanches e Ferramentas de Confeitaria",
+  "loja": "AliExpress",
+  "preco": 59.49,
+  "link": "https://pt.aliexpress.com/item/1005012150136959.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "10kg balanca cozinha digital display lcd"
  }
 ]
