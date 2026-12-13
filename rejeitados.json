@@ -2,18 +2,6 @@
  {
   "data": "2026-11-20",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "ZINNIA",
-  "titulo": "💥 SUPORTE ZINNIA NIMBO 110: MONITOR FLUTUANDO NA ALTURA DOS OLHOS E A MESA LIVRE PRO CAFÉ ☕",
-  "loja": "Telegram @ofertasdodia",
-  "preco": 91.99,
-  "link": "https://meli.la/1DmANk1",
-  "vezes": 1,
-  "novo": false,
-  "chave": "110 flutuando monitor nimbo suporte zinnia"
- },
- {
-  "data": "2026-11-20",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Borossilicato",
   "titulo": "Jarra de Leite de Vidro Borossilicato de Alta Qualidade com Listras, Jarra para Creme, Jarra para Espumar Leite para Café, Jarra para Molho e Caldo, J",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "18cm 9l ceramica leiteira mollycook panela"
+ },
+ {
+  "data": "2026-12-13",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Tapete",
+  "titulo": "Conjunto de 51/53/58mm de Tamper e Distribuidor de Café para Espresso com Tapete de Compactação e Escova de Limpeza, Ferramentas Niveladoras Profissio",
+  "loja": "AliExpress",
+  "preco": 34.39,
+  "link": "https://pt.aliexpress.com/item/1005013649965910.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 53 58mm conjunto distribuidor tamper"
  }
 ]
