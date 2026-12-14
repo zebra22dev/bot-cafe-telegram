@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-21",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Distribuidor de café ajustável com 3 inclinações angulares, tamper de palma para portafiltros de 51/53/58mm, ferramenta de distribuição de café expres",
-  "loja": "AliExpress",
-  "preco": 13.71,
-  "link": "https://pt.aliexpress.com/item/1005012003223326.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "ajustavel angulares cafe distribuidor inclinacoes tamper"
- },
- {
   "data": "2026-12-10",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Pítia",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "710 canudo garrafa ml modofo termica"
+ },
+ {
+  "data": "2026-12-14",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "CÂMERA",
+  "titulo": "💥 A CÂMERA ABRIU ANTES DO SEU CAFÉ.‼",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 35.9,
+  "link": "https://s.shopee.com.br/6L6n1OLpqB?lp=aff",
+  "vezes": 1,
+  "novo": true,
+  "chave": "abriu antes cafe camera seu"
  }
 ]
