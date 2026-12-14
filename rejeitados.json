@@ -2,18 +2,6 @@
  {
   "data": "2026-11-21",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Organizador",
-  "titulo": "💥 Suporte Organizador Para Xícaras De Café Chá Pires Aramado",
-  "loja": "Telegram @ofertasdodia",
-  "preco": 29.79,
-  "link": "https://cupom.cc/4eXnSyDx",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe cha organizador pires suporte xicaras"
- },
- {
-  "data": "2026-11-21",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Buba",
   "titulo": "Garrafa Térmica Buba, Parede Dupla, Azul, Tamanho Único, 400ml",
   "loja": "Amazon",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "532ml aco garrafa portatil termica watersy"
+ },
+ {
+  "data": "2026-12-14",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Alumínio",
+  "titulo": "Cafeteira Italiana Premium Moka de Alumínio com Alça (300ml) Café Expresso Encorpado Preparo Rapido para 6 e 9 Xí",
+  "loja": "Amazon",
+  "preco": 38.47,
+  "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-premium-moka-de-aluminio-com-alca-300ml-cafe-expresso-encorpado-preparo-rapido-para-6-e-9-xi-3326114/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "alca aluminio cafeteira italiana moka premium"
  }
 ]
