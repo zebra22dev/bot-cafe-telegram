@@ -2,18 +2,6 @@
  {
   "data": "2026-11-21",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Buba",
-  "titulo": "Garrafa Térmica Buba, Parede Dupla, Azul, Tamanho Único, 400ml",
-  "loja": "Amazon",
-  "preco": 53.09,
-  "link": "https://www.promobit.com.br/oferta/garrafa-termica-buba-parede-dupla-azul-tamanho-unico-400ml-3237324/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "azul buba dupla garrafa parede termica"
- },
- {
-  "data": "2026-11-21",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Resistente",
   "titulo": "Jarra de Vidro Resistente ao Calor com Bico Gooseneck para Café e Chá, Ideal para Cozinha Doméstica e Restaurantes Ocidentais",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "alca aluminio cafeteira italiana moka premium"
+ },
+ {
+  "data": "2026-12-14",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Parede",
+  "titulo": "Garrafa Térmica 950ml de Inox Parede Dupla Isolamento a Vácuo | Bico Antivazamento Com Alça de Paracord Mantém Q",
+  "loja": "Amazon",
+  "preco": 58.98,
+  "link": "https://www.promobit.com.br/oferta/garrafa-termica-950ml-de-inox-parede-dupla-isolamento-a-vacuo-bico-antivazamento-com-alca-de-paracord-mantem-q-3326494/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "950ml dupla garrafa isolamento parede termica"
  }
 ]
