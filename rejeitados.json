@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-10",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Pítia",
-  "titulo": "Chaleira Elétrica Inox 2 Litros Jarra Desligamento Automático Aquecimento Rápido Bule Pítia",
-  "loja": "Mercado Livre",
-  "preco": 40.0,
-  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-2-litros-jarra-desligamento-automatico-aquecimento-rapido-bule-pitia-3237786/",
-  "vezes": 6,
-  "novo": false,
-  "chave": "automatico chaleira desligamento eletrica jarra litros"
- },
- {
   "data": "2026-12-14",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Ferve",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "abriu antes cafe camera seu"
+ },
+ {
+  "data": "2026-12-15",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "SABOR",
+  "titulo": "SABOR BRASILEIRO 🇧🇷 Com 10 Cápsulas Compatíveis Nespresso ☕",
+  "loja": "Telegram @pechinchou",
+  "preco": 12.74,
+  "link": "https://pechin.co/110221",
+  "vezes": 1,
+  "novo": true,
+  "chave": "10 brasileiro capsulas compativeis nespresso sabor"
  }
 ]
