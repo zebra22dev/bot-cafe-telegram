@@ -2,18 +2,6 @@
  {
   "data": "2026-11-21",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "ESP",
-  "titulo": "Balança de café ESP com alimentação USB, capacidade de 5 kg/0,1 g, alta precisão, balança digital com base de silicone antiderrapante para uso domésti",
-  "loja": "AliExpress",
-  "preco": 40.15,
-  "link": "https://pt.aliexpress.com/item/1005013505611698.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "alimentacao balanca cafe capacidade esp usb"
- },
- {
-  "data": "2026-11-21",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Base",
   "titulo": "Tamper de Café 51/53/58MM com Base Plana/Roscada, Design com Molas, Nivelador de Café com Cabo de Madeira e Retorno Automático, Prensa para Pó de Café",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "cafe copo digital display termico"
+ },
+ {
+  "data": "2026-12-15",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Escova",
+  "titulo": "Escova de Limpeza para Moedor de Café, Escova para Espresso, Acessórios, Escova de Limpeza para Máquina de Moer Café e Escova de Nylon para Espresso",
+  "loja": "AliExpress",
+  "preco": 6.99,
+  "link": "https://pt.aliexpress.com/item/1005008660354255.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe escova escova espresso limpeza moedor"
  }
 ]
