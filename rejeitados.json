@@ -2,18 +2,6 @@
  {
   "data": "2026-11-21",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Grau",
-  "titulo": "Jarra de Aço Inoxidável 304 de Grau Alimentício para Latte Art 250ml com Bico para Vaporização de Leite em Cafeterias Profissionais",
-  "loja": "AliExpress",
-  "preco": 70.39,
-  "link": "https://pt.aliexpress.com/item/1005013502058870.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "304 aco alimenticio grau inoxidavel jarra"
- },
- {
-  "data": "2026-11-21",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "ESP",
   "titulo": "Balança de café ESP com alimentação USB, capacidade de 5 kg/0,1 g, alta precisão, balança digital com base de silicone antiderrapante para uso domésti",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe escova filtros limpeza moedor pincel"
+ },
+ {
+  "data": "2026-12-15",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Display",
+  "titulo": "💥 Copo Térmico Inox Café c/ Display Digital",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 32.26,
+  "link": "https://meli.la/1wZyFEW",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe copo digital display termico"
  }
 ]
