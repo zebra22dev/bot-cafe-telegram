@@ -2,18 +2,6 @@
  {
   "data": "2026-11-21",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Base",
-  "titulo": "Tamper de Café 51/53/58MM com Base Plana/Roscada, Design com Molas, Nivelador de Café com Cabo de Madeira e Retorno Automático, Prensa para Pó de Café",
-  "loja": "AliExpress",
-  "preco": 52.51,
-  "link": "https://pt.aliexpress.com/item/1005011657448900.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "51 53 58mm base cafe tamper"
- },
- {
-  "data": "2026-11-21",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Copo de medição de café expresso 50/75/100ml, com alça de madeira, bicos duplos/únicos, vidro transparente, resistente ao calor, jarro de leite retrô",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe escova escova espresso limpeza moedor"
+ },
+ {
+  "data": "2026-12-15",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor manual de grãos de café e especiarias com mós de cerâmica estilo retrô com cabo de aço inoxidável e mini corpo de madeira",
+  "loja": "AliExpress",
+  "preco": 106.69,
+  "link": "https://pt.aliexpress.com/item/1005013777665911.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe especiarias graos manual moedor mos"
  }
 ]
