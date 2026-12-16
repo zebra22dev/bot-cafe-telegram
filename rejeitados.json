@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-24",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Jarro",
-  "titulo": "Jarro Medidor de Aço Inoxidável para Espuma de Leite com Bico para Servir, Utensílio para Café Espresso, Latte Art e Preparo de Café",
-  "loja": "AliExpress",
-  "preco": 8.2,
-  "link": "https://pt.aliexpress.com/item/1005013013286776.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "aco espuma inoxidavel jarro leite medidor"
- },
- {
   "data": "2026-11-22",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Agitador",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "cafe cliton escala externa manual moedor"
+ },
+ {
+  "data": "2026-12-16",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Eletrônica",
+  "titulo": "Balança Eletrônica Portátil de 5kg/1g com Display Digital LED para Medição de Alimentos e Ferramentas de Cozinha",
+  "loja": "AliExpress",
+  "preco": 17.12,
+  "link": "https://pt.aliexpress.com/item/1005010572821273.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1g 5kg balanca display eletronica portatil"
  }
 ]
