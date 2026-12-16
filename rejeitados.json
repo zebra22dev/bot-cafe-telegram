@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-08",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Jarra de vidro para café com camada de madeira resistente ao calor, 17oz, em borossilicato de alta qualidade, para preparar expresso (1/2 unidade)",
-  "loja": "AliExpress",
-  "preco": 13.56,
-  "link": "https://pt.aliexpress.com/item/1005012742638131.html",
-  "vezes": 3,
-  "novo": false,
-  "chave": "cafe camada jarra madeira resistente vidro"
- },
- {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Jarro",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "antes cafe monte pit seu stop"
+ },
+ {
+  "data": "2026-12-16",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "CLITON",
+  "titulo": "CLITON Moedor de café manual com escala externa, 40 níveis de moagem ajustáveis, núcleo de moagem em cerâmica, ferramenta profissional de alta qualida",
+  "loja": "AliExpress",
+  "preco": 31.39,
+  "link": "https://pt.aliexpress.com/item/1005013767750408.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe cliton escala externa manual moedor"
  }
 ]
