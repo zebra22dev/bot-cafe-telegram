@@ -2,18 +2,6 @@
  {
   "data": "2026-11-22",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Tyeso",
-  "titulo": "Garrafa térmica Tyeso de 500 ml, em aço inoxidável, à prova de vazamentos, com isolamento térmico, sem BPA, ideal para viagens, para beber água e outr",
-  "loja": "AliExpress",
-  "preco": 74.42,
-  "link": "https://pt.aliexpress.com/item/1005013234878943.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "500 aco garrafa ml termica tyeso"
- },
- {
-  "data": "2026-11-22",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "AILIHU",
   "titulo": "Cafeteira AILIHU Pote de compartilhamento de vidro 60 °   Copo de filtro de café mão fermentação conjunto de ferramentas suporte 500ml",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafeteira cafeteira formato gato owl snowy"
+ },
+ {
+  "data": "2026-12-17",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Caixa",
+  "titulo": "Caixa de Resíduos de Café Antiderrapante para Espresso - Acessório Essencial para Baristas e Cafeterias",
+  "loja": "AliExpress",
+  "preco": 20.14,
+  "link": "https://pt.aliexpress.com/item/1005012167692642.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "acessorio antiderrapante cafe caixa espresso residuos"
  }
 ]
