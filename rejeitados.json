@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-26",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "BARATOO",
-  "titulo": "BARATOO ☕ Café em Grãos, ESSE É CLÁSSICO! 😊",
-  "loja": "Telegram @pechinchou",
-  "preco": 31.0,
-  "link": "https://pechin.co/64181",
-  "vezes": 2,
-  "novo": false,
-  "chave": "baratoo cafe classico esse graos"
- },
- {
   "data": "2026-11-22",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Coffee",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "balanca balanca cafe eletronica espresso profissional"
+ },
+ {
+  "data": "2026-12-17",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Estojo",
+  "titulo": "Estojo de cigarros de metal vintage com design de cruz gótica, caixa de tabaco portátil, caixa de armazenamento de cigarros em liga de zinco durável, ",
+  "loja": "AliExpress",
+  "preco": 21.31,
+  "link": "https://pt.aliexpress.com/item/1005013526682241.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cigarros cruz design estojo metal vintage"
  }
 ]
