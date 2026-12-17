@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-29",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Fundo",
-  "titulo": "Prensa de Café de Fundo Plano 51/53/58mm, Prensa de Café Durável em Aço Inoxidável 304, Prensa de Pressão Constante Premium",
-  "loja": "AliExpress",
-  "preco": 17.57,
-  "link": "https://pt.aliexpress.com/item/1005013244552032.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "51 53 cafe fundo plano prensa"
- },
- {
-  "data": "2026-11-22",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Timer",
-  "titulo": "Mini Balança de Café com Timer, Balança Precisa com Tare Automático, Recarregável, 3kg/0.1g, Balança Digital Portátil para Cozinha, para Café de Filtr",
-  "loja": "AliExpress",
-  "preco": 44.54,
-  "link": "https://pt.aliexpress.com/item/1005013603951278.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "balanca balanca cafe mini precisa timer"
- },
- {
   "data": "2026-11-26",
   "motivo": "marca não reconhecida",
   "possivel_marca": "BARATOO",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe capsulas eletrica expresso maquina portatil"
+ },
+ {
+  "data": "2026-12-17",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Bomba",
+  "titulo": "Leite Bomba Sem Fios Sem Dor Bomba de Leite Elétrica Portátil HOMEFISH MY-375, Sem Fios, Inteligente e Biónica, Amamentação Sem Dor, 1200mAh Tipo-C",
+  "loja": "AliExpress",
+  "preco": 268.05,
+  "link": "https://pt.aliexpress.com/item/1005006994548666.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "bomba dor fios leite sem sem"
+ },
+ {
+  "data": "2026-12-17",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Balança eletrónica para café, balança profissional para espresso com temporizador, balança digital recarregável para café preparado manualmente, para ",
+  "loja": "AliExpress",
+  "preco": 808.48,
+  "link": "https://pt.aliexpress.com/item/1005012098119254.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "balanca balanca cafe eletronica espresso profissional"
  }
 ]
