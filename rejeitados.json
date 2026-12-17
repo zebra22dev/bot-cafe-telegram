@@ -2,18 +2,6 @@
  {
   "data": "2026-11-22",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Delta",
-  "titulo": "Delta Q Cápsulas de Café Qalidus Pack XL - Int 10 Torra Média - Pack 40 Cápsulas",
-  "loja": "Amazon",
-  "preco": 53.15,
-  "link": "https://www.promobit.com.br/oferta/delta-q-capsulas-de-cafe-qalidus-pack-xl-int-10-torra-media-pack-40-capsulas-3239662/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe capsulas delta pack qalidus xl"
- },
- {
-  "data": "2026-11-22",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Pulverizador",
   "titulo": "Pulverizador café Garrafa de spray de grãos de café anti mosca antiestática mini pulverizador multicolorido umidificador portátil acessórios moedor de",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "400 600ml expresso jarra pote vidro"
+ },
+ {
+  "data": "2026-12-17",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "LED",
+  "titulo": "Balança eletrónica portátil de 5 kg/1 g, com visor digital LED, para medir o peso de alimentos, ideal para a cozinha e para preparar receitas, um uten",
+  "loja": "AliExpress",
+  "preco": 19.99,
+  "link": "https://pt.aliexpress.com/item/1005013302600873.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "balanca digital eletronica kg portatil visor"
  }
 ]
