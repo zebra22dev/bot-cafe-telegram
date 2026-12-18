@@ -3,18 +3,6 @@
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
-  "titulo": "Chaleira Elétrica Inox 1,8L 1000W 127V",
-  "loja": "Mercado Livre",
-  "preco": 34.71,
-  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-18l-1000w-127v-3241598/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "1000w 8l chaleira eletrica"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
   "titulo": "Moedor manual Moedor de café manual com escala externa, núcleo de cerâmica, 40 níveis de ajuste, acessório profissional para uso doméstico e em viagen",
   "loja": "AliExpress",
   "preco": 39.82,
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco camada copo dupla isolado termico"
+ },
+ {
+  "data": "2026-12-18",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Distribuidor de agulhas de café expresso, ferramentas wdt, aço inoxidável, agitador de pó de café, nivelador, 6 agulhas, acessórios de barista",
+  "loja": "AliExpress",
+  "preco": 8.63,
+  "link": "https://pt.aliexpress.com/item/1005007266834555.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agulhas cafe distribuidor expresso ferramentas wdt"
  }
 ]
