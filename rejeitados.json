@@ -2,18 +2,6 @@
  {
   "data": "2026-11-22",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Parede",
-  "titulo": "Garrafa Térmica Inox 750ml Parede Dupla Com Canudo Premium Verde Militar - R$ 35,29",
-  "loja": "Mercado Livre",
-  "preco": 35.9,
-  "link": "https://www.promobit.com.br/oferta/garrafa-termica-inox-750ml-parede-dupla-com-canudo-premium-verde-militar-r-3529-3240172/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "750ml canudo dupla garrafa parede termica"
- },
- {
-  "data": "2026-11-22",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Aparador",
   "titulo": "💥 Aparador Buffet Bonatto 3 Portas com Pés em Madeira Cantinho Do Café",
   "loja": "Telegram @ofertasdodia",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "900ml flip garrafa straw tampa termica"
+ },
+ {
+  "data": "2026-12-18",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Cafeteira de gotejamento chaleira de gotejamento fermentação fria cafeteira de fermentação fria cafeteira servidor de café cafeteira yuropress",
+  "loja": "AliExpress",
+  "preco": 362.98,
+  "link": "https://pt.aliexpress.com/item/1005009624168923.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafeteira chaleira fermentacao fria gotejamento gotejamento"
  }
 ]
