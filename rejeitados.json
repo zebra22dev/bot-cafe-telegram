@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-22",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Aparador",
-  "titulo": "💥 Aparador Buffet Bonatto 3 Portas com Pés em Madeira Cantinho Do Café",
-  "loja": "Telegram @ofertasdodia",
-  "preco": 190.0,
-  "link": "https://cupom.cc/yDdvUhgy",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aparador bonatto buffet madeira pes portas"
- },
- {
   "data": "2026-12-04",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Ferramenta",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafeteira chaleira fermentacao fria gotejamento gotejamento"
+ },
+ {
+  "data": "2026-12-18",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Good&go",
+  "titulo": "Chaleira Elétrica Good&go 42cha1002000 2l Prata",
+  "loja": "Mercado Livre",
+  "preco": 42.09,
+  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-goodgo-42cha1002000-2l-prata-3337733/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "2l 42cha1002000 chaleira eletrica go good"
  }
 ]
