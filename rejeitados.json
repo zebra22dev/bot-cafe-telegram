@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-16",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Chaleira Elétrica Inox 1,8l 1000w Aquecimento Rápido Automática",
-  "loja": "Mercado Livre",
-  "preco": 31.0,
-  "link": "https://meli.la/1wXWoWK",
-  "vezes": 4,
-  "novo": false,
-  "chave": "1000w 8l aquecimento chaleira eletrica rapido"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "AQUECIMENTO RÁPIDO ☕ Com a chaleira elétrica inox de 1,8L!",
-  "loja": "Telegram @pechinchou",
-  "preco": 34.0,
-  "link": "https://pechin.co/91623",
-  "vezes": 1,
-  "novo": false,
-  "chave": "8l aquecimento chaleira eletrica rapido"
- },
- {
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "aproveitaaa cafe moedor"
+ },
+ {
+  "data": "2026-12-18",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Display",
+  "titulo": "Copo Térmico de 500ML com Display de Temperatura em Aço Inoxidável, Garrafa Térmica Dividida para Uso Externo, Copo Isolado a Vácuo, Presente",
+  "loja": "AliExpress",
+  "preco": 24.72,
+  "link": "https://pt.aliexpress.com/item/1005012161575235.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "500ml aco copo display temperatura termico"
+ },
+ {
+  "data": "2026-12-18",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Copo térmico isolado de camada dupla de aço inoxidável para moto, garrafa de água para acampamento, xícara de chá",
+  "loja": "AliExpress",
+  "preco": 19.99,
+  "link": "https://pt.aliexpress.com/item/1005010313455117.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco camada copo dupla isolado termico"
  }
 ]
