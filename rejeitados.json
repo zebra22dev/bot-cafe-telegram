@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Moedor manual Moedor de café manual com escala externa, núcleo de cerâmica, 40 níveis de ajuste, acessório profissional para uso doméstico e em viagen",
-  "loja": "AliExpress",
-  "preco": 39.82,
-  "link": "https://pt.aliexpress.com/item/1005013479486830.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe escala manual manual moedor moedor"
- },
- {
   "data": "2026-12-15",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Mimo",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "agulhas cafe distribuidor expresso ferramentas wdt"
+ },
+ {
+  "data": "2026-12-19",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Bule de café em aço inoxidável com bico em forma de pescoço de ganso, capacidade de 550 ml/850 ml, para preparação de café por gotejamento, com escala",
+  "loja": "AliExpress",
+  "preco": 74.59,
+  "link": "https://pt.aliexpress.com/item/1005013450864464.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco bico bule cafe forma inoxidavel"
  }
 ]
