@@ -2,18 +2,6 @@
  {
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Hojicha",
-  "titulo": "Hojicha Chá Verde Torrado Namu Matcha 30 g",
-  "loja": "Café Store",
-  "preco": 89.0,
-  "link": "https://www.cafestore.com.br/hojicha-cha-verde-torrado-namu-matcha-30-g-5149/p",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cha hojicha matcha namu torrado verde"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "PURI",
   "titulo": "PURI Blend exclusivo de Ube e Taro da Namu Matcha 50 g",
   "loja": "Café Store",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "artesanal cafeteira coffee conjunto havnmore obsidian"
+ },
+ {
+  "data": "2026-12-19",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Mantém",
+  "titulo": "😍 GARRAFA TÉRMICA DE 1L 🫗 Mantém bebidas geladas por 24 horas!",
+  "loja": "Telegram @pechinchou",
+  "preco": 47.4,
+  "link": "https://pechin.co/138835",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1l bebidas garrafa geladas mantem termica"
  }
 ]
