@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-15",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Mimo",
-  "titulo": "Cafeteira Prensa Francesa 350ml Mimo Style",
-  "loja": "Amazon",
-  "preco": 17.88,
-  "link": "https://www.promobit.com.br/oferta/cafeteira-prensa-francesa-350ml-mimo-style-3241660/",
-  "vezes": 19,
-  "novo": false,
-  "chave": "350ml cafeteira francesa mimo prensa style"
- },
- {
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Porcelana",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco bico bule cafe forma inoxidavel"
+ },
+ {
+  "data": "2026-12-19",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "MEU",
+  "titulo": "💥 MEU CAFÉ CAIU NO TECLADO; A REUNIÃO ASSISTIU.‼",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 33.74,
+  "link": "https://link.amazon/B0cefa5Gz",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe caiu meu no reuniao teclado"
  }
 ]
