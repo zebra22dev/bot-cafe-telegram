@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "WISDOM",
-  "titulo": "CF WISDOM Classic Vintage 600ML Jarra de Aço Inoxidável para Café com Display de Temperatura, Chaleira Gooseneck para Preparo Manual, Ferramenta de Ba",
-  "loja": "AliExpress",
-  "preco": 124.99,
-  "link": "https://pt.aliexpress.com/item/1005013130324238.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "600ml cf classic jarra vintage wisdom"
- },
- {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe expresso maquina portatil"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ferro",
+  "titulo": "💥 Porta Cápsulas Café em Ferro Preto Organizador de Cápsulas para Bancada",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 29.9,
+  "link": "https://s.shopee.com.br/9fNO6yVlPn?lp=aff",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe capsulas capsulas ferro organizador porta"
  }
 ]
