@@ -2,18 +2,6 @@
  {
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Chocolate",
-  "titulo": "Chocolate Cremoso 30% Cacau Mixato 900g",
-  "loja": "Café Store",
-  "preco": 107.0,
-  "link": "https://www.cafestore.com.br/chocolate-cremoso-30--cacau-mixato-900g-3096/p",
-  "vezes": 1,
-  "novo": false,
-  "chave": "30 900g cacau chocolate cremoso mixato"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Chá",
   "titulo": "Chá Dolce Mate Gelado em pó 1 kg",
   "loja": "Café Store",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "abajur ceramica cupula grego iluminacao tecido"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agulhas",
+  "titulo": "Agulhas De Agitação De Café, Agulha De Distribuidor De Pó De Espresso, Base De Liga De Alumínio, Ferramentas WDT",
+  "loja": "AliExpress",
+  "preco": 37.05,
+  "link": "https://pt.aliexpress.com/item/1005006385489795.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agitacao agulha agulhas cafe distribuidor po"
  }
 ]
