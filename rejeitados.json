@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Garrafa de água isolada em aço inoxidável, com capacidade de 800/1000 ml, design à prova de vazamentos e alça prática para facilitar o transporte, ide",
-  "loja": "AliExpress",
-  "preco": 83.84,
-  "link": "https://pt.aliexpress.com/item/1005013245128765.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco agua capacidade garrafa inoxidavel isolada"
- },
- {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
   "possivel_marca": "TEM",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "500 april cafe jarra transparente vidro"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agitador",
+  "titulo": "Agitador telescópico de café expresso, agulha magnética, ferramenta distribuidora de café expresso, acessórios para barista, ferramenta wdt",
+  "loja": "AliExpress",
+  "preco": 78.49,
+  "link": "https://pt.aliexpress.com/item/1005008337374618.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agitador agulha cafe expresso magnetica telescopico"
  }
 ]
