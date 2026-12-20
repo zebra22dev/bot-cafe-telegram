@@ -3,18 +3,6 @@
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Chocolate",
-  "titulo": "Chocolate Cremoso Maxi Mixato 900g",
-  "loja": "Café Store",
-  "preco": 94.5,
-  "link": "https://www.cafestore.com.br/chocolate-cremoso-maxi-mixato-900g-3097/p",
-  "vezes": 1,
-  "novo": false,
-  "chave": "900g chocolate cremoso maxi mixato"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Chocolate",
   "titulo": "Chocolate Cremoso 30% Cacau Mixato 900g",
   "loja": "Café Store",
   "preco": 107.0,
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "eletrico graos manual moedor novo portatil"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Abajur",
+  "titulo": "Abajur Grego com Cúpula Tecido Iluminação Em Cerâmica Café",
+  "loja": "Telegram @cupons",
+  "preco": 229.0,
+  "link": "https://link.amazon/B002T1ZNR",
+  "vezes": 1,
+  "novo": true,
+  "chave": "abajur ceramica cupula grego iluminacao tecido"
  }
 ]
