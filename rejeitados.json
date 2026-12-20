@@ -3,18 +3,6 @@
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
-  "titulo": "Chaleira Elétrica Vidro 1,7L Desligamento Automático - 220V",
-  "loja": "Magazine Luiza",
-  "preco": 47.97,
-  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-vidro-17l-desligamento-automatico-220v-3243284/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "7l automatico chaleira desligamento eletrica vidro"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
   "titulo": "Garrafa de água isolada em aço inoxidável, com capacidade de 800/1000 ml, design à prova de vazamentos e alça prática para facilitar o transporte, ide",
   "loja": "AliExpress",
   "preco": 83.84,
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "250g blend cafe especial graos mestre"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "April",
+  "titulo": "Jarra de café de vidro transparente April 500 ml com alça e tampa, resistente ao calor, para uso doméstico, no escritório e por baristas",
+  "loja": "AliExpress",
+  "preco": 243.99,
+  "link": "https://pt.aliexpress.com/item/1005013707252773.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "500 april cafe jarra transparente vidro"
  }
 ]
