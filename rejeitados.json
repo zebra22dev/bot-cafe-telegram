@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Chá",
-  "titulo": "Chá Dolce Mate Gelado em pó 1 kg",
-  "loja": "Café Store",
-  "preco": 54.9,
-  "link": "https://www.cafestore.com.br/cha-dolce-mate-gelado-em-po-1-kg_1685/p",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cha dolce gelado kg mate po"
- },
- {
   "data": "2026-12-15",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Alumínio",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "agitacao agulha agulhas cafe distribuidor po"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Garrafa térmica de aço inoxidável de 530ml para atividades ao ar livre, copo de grande capacidade, portátil, para esportes, viagens, carro, chaleira.",
+  "loja": "AliExpress",
+  "preco": 36.68,
+  "link": "https://pt.aliexpress.com/item/1005007011569705.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "530ml aco atividades garrafa inoxidavel termica"
  }
 ]
