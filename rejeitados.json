@@ -2,18 +2,6 @@
  {
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "PURI",
-  "titulo": "PURI Blend exclusivo de Ube e Taro da Namu Matcha 50 g",
-  "loja": "Café Store",
-  "preco": 80.0,
-  "link": "https://www.cafestore.com.br/puri-blend-exclusivo-de-ube-e-taro-da-namu-matcha-50-g-5148/p",
-  "vezes": 1,
-  "novo": false,
-  "chave": "blend exclusivo namu puri taro ube"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Chocolate",
   "titulo": "Chocolate Cremoso Maxi Mixato 900g",
   "loja": "Café Store",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "1l bebidas garrafa geladas mantem termica"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Novo portátil elétrico \\ manual moedor de grãos de café doméstico 30 engrenagens externamente ajustável máquina café moedores recarregáveis",
+  "loja": "AliExpress",
+  "preco": 58.1,
+  "link": "https://pt.aliexpress.com/item/1005008140697826.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "eletrico graos manual moedor novo portatil"
  }
 ]
