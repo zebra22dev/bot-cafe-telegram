@@ -3,54 +3,6 @@
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
-  "titulo": "Moedor de café manual estilo vintage, tipo gaveta, com manivela, corpo em madeira, design requintado",
-  "loja": "AliExpress",
-  "preco": 105.69,
-  "link": "https://pt.aliexpress.com/item/1005013578101918.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe estilo manual moedor tipo vintage"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Gourmet",
-  "titulo": "Café Gourmet Sul de Minas 250g",
-  "loja": "Amazon",
-  "preco": 17.9,
-  "link": "https://www.promobit.com.br/oferta/cafe-gourmet-sul-de-minas-250g-3242015/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "250g cafe gourmet minas sul"
- },
- {
-  "data": "2026-12-04",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Ferramenta",
-  "titulo": "Distribuidor de Café Ferramenta de Distribuição/Nivelador de Espresso com 3 Rampas Anguladas Ajustáveis, Tamper de Palma, Compatível com Porta-Filtro ",
-  "loja": "AliExpress",
-  "preco": 23.06,
-  "link": "https://pt.aliexpress.com/item/1005013671707100.html",
-  "vezes": 4,
-  "novo": false,
-  "chave": "cafe distribuicao distribuidor espresso ferramenta nivelador"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Eletrônica",
-  "titulo": "40kg/10g 1PC Balança Eletrônica Multifuncional Mini Portátil de Pesca, Bagagem e Gancho de Peso Digital de Bolso",
-  "loja": "AliExpress",
-  "preco": 8.79,
-  "link": "https://pt.aliexpress.com/item/1005013603989275.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "10g 1pc 40kg balanca eletronica multifuncional"
- },
- {
-  "data": "2026-11-23",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
   "titulo": "Chaleira Elétrica Vidro 1,7L Desligamento Automático - 220V",
   "loja": "Magazine Luiza",
   "preco": 47.97,
@@ -4068,14 +4020,14 @@
   "chave": "chaleira eletrica essa litros precinhoo top"
  },
  {
-  "data": "2026-12-10",
+  "data": "2026-12-20",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Especial",
   "titulo": "Café Especial Bourbon Amarelo (10201) em Grãos 250g",
   "loja": "Vinni Coffee",
-  "preco": 49.0,
+  "preco": 39.0,
   "link": "https://vinnicoffee.com.br/produtos/cafe-especial-bourbon-amarelo-10201-em-graos-250-g/?entry_path=category",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "10201 amarelo bourbon cafe especial graos"
  },
@@ -4798,5 +4750,53 @@
   "vezes": 1,
   "novo": true,
   "chave": "12 aluminio cafeteira italiana moka xicaras"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Especial",
+  "titulo": "Café Especial Arara (10429) em Grãos 250 G",
+  "loja": "Vinni Coffee",
+  "preco": 39.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-especial-arara-10429-em-graos-250-g/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "10429 250 arara cafe especial graos"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Especial",
+  "titulo": "Café Especial Catucai Amarelo (10184) em Grãos 250 g",
+  "loja": "Vinni Coffee",
+  "preco": 39.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-especial-catucai-amarelo-10184-em-graos-250-g-1nrft/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "10184 amarelo cafe catucai especial graos"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Gourmet",
+  "titulo": "Café Gourmet Moído Com Cardamomo 250g",
+  "loja": "Vinni Coffee",
+  "preco": 39.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-gourmet-moido-com-cardamomo-250g/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "250g cafe cardamomo gourmet moido"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Especial",
+  "titulo": "Café Especial Blend do Mestre em Grãos 250g",
+  "loja": "Vinni Coffee",
+  "preco": 39.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-especial-blend-do-mestre-em-graos-250g/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "250g blend cafe especial graos mestre"
  }
 ]
