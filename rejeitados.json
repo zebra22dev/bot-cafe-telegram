@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-15",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Alumínio",
-  "titulo": "Cafeteira Italiana Moka Alumínio 12 Xícaras",
-  "loja": "Amazon",
-  "preco": 50.0,
-  "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-moka-aluminio-12-xicaras-3241643/",
-  "vezes": 10,
-  "novo": false,
-  "chave": "12 aluminio cafeteira italiana moka xicaras"
- },
- {
   "data": "2026-11-23",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Estilo",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "530ml aco atividades garrafa inoxidavel termica"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Household",
+  "titulo": "Household Francês Filtro Panela De Pressão, Aparelho De Cerveja De Café, Máquina De Chá, Filtro De Café De Pressão De Vidro, Filtro De Café",
+  "loja": "AliExpress",
+  "preco": 37.99,
+  "link": "https://pt.aliexpress.com/item/1005007468592499.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aparelho filtro frances household panela pressao"
  }
 ]
