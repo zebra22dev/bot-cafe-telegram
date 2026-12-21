@@ -2,18 +2,6 @@
  {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Distribuidor 1 unidade de distribuidor de 6 agulhas em aço inoxidável para espresso, misturador, dispensador, nivelador, agulha para mexer café, ferra",
-  "loja": "AliExpress",
-  "preco": 12.23,
-  "link": "https://pt.aliexpress.com/item/1005013676227031.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco agulhas distribuidor distribuidor inoxidavel unidade"
- },
- {
-  "data": "2026-11-24",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Bravo",
   "titulo": "Bravo Café Tenor em Grãos 500G",
   "loja": "Amazon",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aco escala frother inoxidavel jarro leite"
+ },
+ {
+  "data": "2026-12-21",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Balança digital cozinha precisão Balança digital de cozinha, mini bolso, aço inoxidável, joias de precisão, balança eletrônica, peso, grama de ouro, 0",
+  "loja": "AliExpress",
+  "preco": 31.34,
+  "link": "https://pt.aliexpress.com/item/1005006967723000.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "balanca balanca cozinha digital digital precisao"
  }
 ]
