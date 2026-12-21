@@ -2,18 +2,6 @@
  {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "TEM",
-  "titulo": "💥 TEM A CAFETEIRA NA SHOPEE TAMBÉM",
-  "loja": "Telegram @ofertasdodia",
-  "preco": 49.9,
-  "link": "https://cupom.cc/dm9ecHT4",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafeteira na shopee tambem tem"
- },
- {
-  "data": "2026-11-24",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Distribuidor 1 unidade de distribuidor de 6 agulhas em aço inoxidável para espresso, misturador, dispensador, nivelador, agulha para mexer café, ferra",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "agitador agulha cafe expresso magnetica telescopico"
+ },
+ {
+  "data": "2026-12-21",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Frother",
+  "titulo": "Aço inoxidável Leite Frother Jarro com Escala, Espresso Café Leite Espuma, Acessórios de Cozinha, Latte Container, Metal",
+  "loja": "AliExpress",
+  "preco": 35.16,
+  "link": "https://pt.aliexpress.com/item/1005007767142657.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco escala frother inoxidavel jarro leite"
  }
 ]
