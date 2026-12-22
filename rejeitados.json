@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-12",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Cafezinho",
-  "titulo": "Jogo Xicaras Café Cafezinho Vidro Com Pires Madeira Coração",
-  "loja": "Mercado Livre",
-  "preco": 45.0,
-  "link": "https://www.promobit.com.br/oferta/jogo-xicaras-cafe-cafezinho-vidro-com-pires-madeira-coracao-3321107/",
-  "vezes": 2,
-  "novo": false,
-  "chave": "cafe cafezinho jogo pires vidro xicaras"
- },
- {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
   "possivel_marca": "CORREEEEE",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "1l canelada garrafa termica tuut zaya"
+ },
+ {
+  "data": "2026-12-22",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Chaleira elétrica de pescoço de ganso para verter água, 1000 ml, 1200 W, 5 níveis de temperatura, controle preciso do fluxo, aquecimento rápido, plugu",
+  "loja": "AliExpress",
+  "preco": 360.99,
+  "link": "https://pt.aliexpress.com/item/1005013844701015.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agua chaleira eletrica ganso pescoco verter"
  }
 ]
