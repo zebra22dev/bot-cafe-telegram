@@ -2,18 +2,6 @@
  {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "CORREEEEE",
-  "titulo": "CORREEEEE 🏃🏻 ☕️ DESFRUTE DO CAFÉ EM PÓ PILÃO ☀",
-  "loja": "Telegram @pechinchou",
-  "preco": 16.0,
-  "link": "https://pechin.co/160051",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe correeeee desfrute pilao po"
- },
- {
-  "data": "2026-11-24",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Explorer",
   "titulo": "Garrafa Térmica de Aço Inox Explorer Azul 650ml",
   "loja": "Amazon",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "agua chaleira eletrica ganso pescoco verter"
+ },
+ {
+  "data": "2026-12-22",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Leite barista Copo para espuma de leite com bico de aço inoxidável e escala 420 ml para latte art de café acessórios para barista",
+  "loja": "AliExpress",
+  "preco": 43.19,
+  "link": "https://pt.aliexpress.com/item/1005013841243875.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "barista bico copo espuma leite leite"
  }
 ]
