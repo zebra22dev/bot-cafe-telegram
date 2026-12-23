@@ -2,18 +2,6 @@
  {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Aparador",
-  "titulo": "Aparador Industrial Mesa Buffet Balcão Multiuso Decorativo para Sala Cantinho do Café 2 Prateleiras",
-  "loja": "TikTok Shop ",
-  "preco": 125.83,
-  "link": "https://www.promobit.com.br/oferta/aparador-industrial-mesa-buffet-balcao-multiuso-decorativo-para-sala-cantinho-do-cafe-2-prateleiras-3248640/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aparador balcao buffet industrial mesa multiuso"
- },
- {
-  "data": "2026-11-24",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Medidora",
   "titulo": "Jarra Medidora de Aço Inoxidável para Café 350ml 600ml 1000ml, Jarra para Espumar Leite para Latte e Cappuccino, Uso Doméstico",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "arara cafe equilibrio especial super um"
+ },
+ {
+  "data": "2026-12-23",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Cafeteira Italiana Moka Inox 450ml",
+  "loja": "Magazine Luiza",
+  "preco": 56.46,
+  "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-moka-inox-450ml-3349304/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "450ml cafeteira italiana moka"
  }
 ]
