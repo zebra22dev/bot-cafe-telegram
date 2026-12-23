@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-24",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Explorer",
-  "titulo": "Garrafa Térmica de Aço Inox Explorer Azul 650ml",
-  "loja": "Amazon",
-  "preco": 32.0,
-  "link": "https://www.promobit.com.br/oferta/garrafa-termica-de-aco-inox-explorer-azul-650ml-3247679/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "650ml aco azul explorer garrafa termica"
- },
- {
   "data": "2026-12-03",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Cerâmica",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "barista bico copo espuma leite leite"
+ },
+ {
+  "data": "2026-12-23",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Delta",
+  "titulo": "💥 Máquina de Café Expresso Delta Q Mini Qool - Cafeteira Elétrica em Cápsulas Exclusivas Delta Q",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 210.87,
+  "link": "https://s.shopee.com.br/6fjrJcDN4F?lp=aff",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe delta expresso maquina mini qool"
  }
 ]
