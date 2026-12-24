@@ -2,18 +2,6 @@
  {
   "data": "2026-11-24",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Medidora",
-  "titulo": "Jarra Medidora de Aço Inoxidável para Café 350ml 600ml 1000ml, Jarra para Espumar Leite para Latte e Cappuccino, Uso Doméstico",
-  "loja": "AliExpress",
-  "preco": 8.82,
-  "link": "https://pt.aliexpress.com/item/1005012200783373.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "350ml aco cafe inoxidavel jarra medidora"
- },
- {
-  "data": "2026-11-24",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Presilha",
   "titulo": "De Presilha Cabelo Laço Presilha de Cabelo Coreana com Laço de Renda, Fita Longa Moderna, Grampo de Cabelo, Faixa de Cabelo para Mulheres e Meninas, A",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "450ml cafeteira italiana moka"
+ },
+ {
+  "data": "2026-12-24",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "SEU",
+  "titulo": "💥 SEU CAFÉ GANHA REFORÇO SEM FILA.‼",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 76.39,
+  "link": "https://meli.la/182o6Ly",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe fila ganha reforco sem seu"
  }
 ]
