@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-04",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Tampers",
-  "titulo": "Distribuidor De Café Espresso Tampers, Cabo De Madeira, Martelo De Pó, 51mm, 53mm, 58mm",
-  "loja": "AliExpress",
-  "preco": 13.93,
-  "link": "https://pt.aliexpress.com/item/1005006883965980.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "cabo cafe distribuidor espresso madeira tampers"
- },
- {
   "data": "2026-11-25",
   "motivo": "marca não reconhecida",
   "possivel_marca": "REGIÕES",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe evite mao na posto reuniao"
+ },
+ {
+  "data": "2026-12-24",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Pítia",
+  "titulo": "Chaleira Elétrica Inox 2 Litros Jarra Desligamento Automático Aquecimento Rápido Bule Pítia",
+  "loja": "Mercado Livre",
+  "preco": 40.0,
+  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-2-litros-jarra-desligamento-automatico-aquecimento-rapido-bule-pitia-3237786/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "automatico chaleira desligamento eletrica jarra litros"
  }
 ]
