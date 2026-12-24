@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-03",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Copo medidor de café de vidro resistente ao calor 75ML com alça e balança de madeira – jarro de leite para café expresso/latte – ferramenta barista",
-  "loja": "AliExpress",
-  "preco": 13.69,
-  "link": "https://pt.aliexpress.com/item/1005009223726243.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "ao cafe copo medidor resistente vidro"
- },
- {
   "data": "2026-11-25",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Vittak",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafeteira capsulas digital display eletrica portatil"
+ },
+ {
+  "data": "2026-12-24",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Leeseph",
+  "titulo": "Leeseph Glass Coffee Server para Despeje o Café, Chá Vertical Listrado, Cofre para microondas, Corpo de vidro impermeável, 400ml 600ml",
+  "loja": "AliExpress",
+  "preco": 26.89,
+  "link": "https://pt.aliexpress.com/item/1005006068039887.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe coffee despeje glass leeseph server"
  }
 ]
