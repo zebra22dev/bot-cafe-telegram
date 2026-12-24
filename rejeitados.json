@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-25",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "REGIÕES",
-  "titulo": "CAFÉ REGIÕES BRASILEIRAS CERRADO 250G",
-  "loja": "Amazon",
-  "preco": 15.0,
-  "link": "https://www.promobit.com.br/oferta/cafe-regioes-brasileiras-cerrado-250g-3250618/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "250g brasileiras cafe cerrado regioes"
- },
- {
   "data": "2026-12-03",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "automatico chaleira desligamento eletrica jarra litros"
+ },
+ {
+  "data": "2026-12-24",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Display",
+  "titulo": "💥 Cafeteira Portátil Elétrica Display Digital Cápsulas E Pó Cinza-escuro",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 199.0,
+  "link": "https://meli.la/1LuDM6p",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafeteira capsulas digital display eletrica portatil"
  }
 ]
