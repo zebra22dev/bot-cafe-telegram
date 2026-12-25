@@ -2,30 +2,6 @@
  {
   "data": "2026-11-26",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Cantinho",
-  "titulo": "Kit Cantinho Do Café Completo Com Bandeja E Decoração Preto",
-  "loja": "Mercado Livre",
-  "preco": 21.67,
-  "link": "https://www.promobit.com.br/oferta/kit-cantinho-do-cafe-completo-com-bandeja-e-decoracao-preto-3255647/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "bandeja cafe cantinho completo decoracao"
- },
- {
-  "data": "2026-12-12",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Empresas",
-  "titulo": "Máquina de Café Expresso para Empresas com Moedor Integrado Cafeteira Cappuccino 20 Bar 850W Tanque 1.6L - Café em Gr",
-  "loja": "Mercado Livre",
-  "preco": 667.44,
-  "link": "https://www.promobit.com.br/oferta/maquina-de-cafe-expresso-para-empresas-com-moedor-integrado-cafeteira-cappuccino-20-b-3295479/",
-  "vezes": 5,
-  "novo": false,
-  "chave": "cafe empresas expresso integrado maquina moedor"
- },
- {
-  "data": "2026-11-26",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "1 conjunto de balança de café eletrônica com almofada de silicone balança de café digital com temporizador display led carregamento usb uso em café em",
   "loja": "AliExpress",
@@ -1908,14 +1884,14 @@
   "chave": "baratinho cafe coador papel precisar sem"
  },
  {
-  "data": "2026-12-15",
+  "data": "2026-12-25",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Mimo",
   "titulo": "Mimo Style Cafeteira Prensa Francesa, Capacidade P 350 Ml - (amazon)",
   "loja": "Amazon",
   "preco": 17.88,
   "link": "https://www.promobit.com.br/oferta/mimo-style-cafeteira-prensa-francesa-capacidade-para-350-ml-com-haste-e-alca-resistente-3241633/",
-  "vezes": 15,
+  "vezes": 18,
   "novo": false,
   "chave": "cafeteira capacidade francesa mimo prensa style"
  },
@@ -2388,26 +2364,26 @@
   "chave": "cafe ferramenta manivela manual manual moedor"
  },
  {
-  "data": "2026-12-15",
+  "data": "2026-12-25",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Cremeira",
   "titulo": "Cafeteira Prensa Francesa de Vidro 350ML Cremeira Inox Com Tampa Preta Prata",
   "loja": "Shopee",
   "preco": 27.48,
   "link": "https://www.promobit.com.br/oferta/cafeteira-prensa-francesa-de-vidro-350ml-cremeira-inox-com-tampa-preta-prata-3150598/",
-  "vezes": 5,
+  "vezes": 6,
   "novo": false,
   "chave": "350ml cafeteira cremeira francesa prensa vidro"
  },
  {
-  "data": "2026-12-15",
+  "data": "2026-12-25",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Mimo",
   "titulo": "Mimo Style Cafeteira Prensa Francesa, Com Haste e Alça",
   "loja": "Amazon",
   "preco": 22.19,
   "link": "https://www.promobit.com.br/oferta/mimo-style-cafeteira-prensa-francesa-com-haste-e-alca-3191452/",
-  "vezes": 5,
+  "vezes": 6,
   "novo": false,
   "chave": "cafeteira francesa haste mimo prensa style"
  },
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "brew cafeteira cold owl snowy vidro"
+ },
+ {
+  "data": "2026-12-25",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Mimo",
+  "titulo": "Cafeteira Prensa Francesa Mimo Style 350mL",
+  "loja": "Amazon",
+  "preco": 17.88,
+  "link": "https://www.promobit.com.br/oferta/cafeteira-prensa-francesa-350ml-mimo-style-3241660/",
+  "vezes": 2,
+  "novo": true,
+  "chave": "350ml cafeteira francesa mimo prensa style"
+ },
+ {
+  "data": "2026-12-25",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Cafeteira Prensa Francesa Vidro Aço Inox 350ml",
+  "loja": "Shopee",
+  "preco": 39.9,
+  "link": "https://www.promobit.com.br/oferta/cafeteira-prensa-francesa-vidro-aco-inox-350ml-3137066/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "350ml aco cafeteira francesa prensa vidro"
  }
 ]
