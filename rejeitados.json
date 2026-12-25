@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "51/53/58mm calcadeira de café de madeira de nogueira-mazer de café expresso manual com pressão constante, ferramenta profissional de barista para café",
-  "loja": "AliExpress",
-  "preco": 20.99,
-  "link": "https://pt.aliexpress.com/item/1005009508871683.html",
-  "vezes": 2,
-  "novo": false,
-  "chave": "51 53 58mm cafe calcadeira madeira"
- },
- {
   "data": "2026-12-04",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Pour-over",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe filtro pote pote reutilizavel vidro"
+ },
+ {
+  "data": "2026-12-25",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "HomeWise",
+  "titulo": "Espresso Tamper Elétrica HomeWise TE-2 58mm Máquina automática de adulteração de café Touchscreen Elétrica Espresso Tamper 58,5MM Tamper elétrico ajus",
+  "loja": "AliExpress",
+  "preco": 1123.82,
+  "link": "https://pt.aliexpress.com/item/1005010243079757.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "58mm eletrica espresso homewise tamper te"
  }
 ]
