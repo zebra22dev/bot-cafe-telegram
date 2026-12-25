@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Cozinha",
-  "titulo": "Balança Cozinha Digital Alta Precisão 0,1 até 10kg em Inox",
-  "loja": "AliExpress",
-  "preco": 24.59,
-  "link": "https://pt.aliexpress.com/item/1005012857784740.html",
-  "vezes": 3,
-  "novo": false,
-  "chave": "alta ate balanca cozinha digital precisao"
- },
- {
-  "data": "2026-11-25",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Moedor de café manual retrô, com broca de cerâmica, manivela, para espresso, dobrável, portátil, lavável, para moagem de grãos, para viagens e camping",
-  "loja": "AliExpress",
-  "preco": 12.43,
-  "link": "https://pt.aliexpress.com/item/1005012259763378.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "broca cafe ceramica manual moedor retro"
- },
- {
   "data": "2026-11-26",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Cantinho",
@@ -4798,5 +4774,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "art bico espumar jarra latte pontiagudo"
+ },
+ {
+  "data": "2026-12-25",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Coffee",
+  "titulo": "Coffee Tamper Powder Hammer, Pressionando o punho de madeira, Distribuidor de café e Espresso Mat, Tampers Machine",
+  "loja": "AliExpress",
+  "preco": 8.99,
+  "link": "https://pt.aliexpress.com/item/1005006770251511.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "coffee hammer powder pressionando punho tamper"
+ },
+ {
+  "data": "2026-12-25",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Snowy",
+  "titulo": "Snowy Owl Cafeteira de Vidro para Cold Brew, Gotejamento de Café Gelado, Infusão a Frio de Chá e Bebidas Geladas",
+  "loja": "AliExpress",
+  "preco": 132.59,
+  "link": "https://pt.aliexpress.com/item/1005013731806698.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "brew cafeteira cold owl snowy vidro"
  }
 ]
