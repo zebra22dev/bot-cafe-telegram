@@ -2,18 +2,6 @@
  {
   "data": "2026-11-26",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Jarro",
-  "titulo": "Jarro de espuma de leite, recipiente de aço inoxidável 100ml 350ml 600ml, jarro de espuma, copos de café, latte barista, acessório para máquina de caf",
-  "loja": "AliExpress",
-  "preco": 9.6,
-  "link": "https://pt.aliexpress.com/item/1005007171005443.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco espuma inoxidavel jarro leite recipiente"
- },
- {
-  "data": "2026-11-26",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Americano",
   "titulo": "Copo térmico de aço inoxidável 304 de 600 ml com canudo, copo reutilizável de dupla camada para Americano gelado, café e água fria, portátil",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe cafe copo copo vidro vidro"
+ },
+ {
+  "data": "2026-12-26",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Listras",
+  "titulo": "Jarra de Vidro para Café - 400ml/600ml, Cafeteira com Listras Verticais para Café e Chá, Segura para Micro-ondas e Corpo de Vidro Resistente ao Calor",
+  "loja": "AliExpress",
+  "preco": 28.09,
+  "link": "https://pt.aliexpress.com/item/1005011547504005.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "400ml 600ml cafe cafeteira jarra vidro"
  }
 ]
