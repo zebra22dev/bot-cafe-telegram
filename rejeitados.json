@@ -2,18 +2,6 @@
  {
   "data": "2026-11-26",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "CF-100",
-  "titulo": "💥 Cafeteira Elétrica 20 Xícaras CF-100 Kian 600W Preta",
-  "loja": "Telegram @ofertasdodia",
-  "preco": 79.04,
-  "link": "https://cupom.cc/lb6JaDAk",
-  "vezes": 1,
-  "novo": false,
-  "chave": "100 20 cafeteira cf eletrica xicaras"
- },
- {
-  "data": "2026-11-26",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Jarro",
   "titulo": "Jarro de espuma de leite, recipiente de aço inoxidável 100ml 350ml 600ml, jarro de espuma, copos de café, latte barista, acessório para máquina de caf",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "500ml aco agua inoxidavel quente vacuo"
+ },
+ {
+  "data": "2026-12-26",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Vidro Copo café Copo de café de vidro listrado de grande capacidade com tampa de palha transparente copos para suco canecas de café gelado drinkware",
+  "loja": "AliExpress",
+  "preco": 20.1,
+  "link": "https://pt.aliexpress.com/item/1005009834440753.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe cafe copo copo vidro vidro"
  }
 ]
