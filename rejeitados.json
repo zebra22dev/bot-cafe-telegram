@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-21",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "LYOR",
-  "titulo": "💥 LYOR Garrafa Térmica de Aço Inox Explorer Azul 650ml",
-  "loja": "Telegram @ofertasdodia",
-  "preco": 32.0,
-  "link": "https://link.amazon/B08wF7W1F",
-  "vezes": 5,
-  "novo": false,
-  "chave": "aco azul explorer garrafa lyor termica"
- },
- {
   "data": "2026-11-26",
   "motivo": "marca não reconhecida",
   "possivel_marca": "CF-100",
@@ -924,14 +912,14 @@
   "chave": "cafe filtro jarra magpie v60 vidro"
  },
  {
-  "data": "2026-11-28",
+  "data": "2026-12-26",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Parede",
   "titulo": "Garrafa Térmica de Aço Inoxidável de Parede Dupla HTMCK, Frasco a Vácuo Isolado, À Prova de Vazamentos, para Café, Chá e Uso no Escritório",
   "loja": "AliExpress",
-  "preco": 44.6,
+  "preco": 32.99,
   "link": "https://pt.aliexpress.com/item/1005007822624326.html",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "aco dupla garrafa inoxidavel parede termica"
  },
@@ -4320,14 +4308,14 @@
   "chave": "agitacao agulha agulhas cafe distribuidor po"
  },
  {
-  "data": "2026-12-20",
+  "data": "2026-12-26",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Garrafa térmica de aço inoxidável de 530ml para atividades ao ar livre, copo de grande capacidade, portátil, para esportes, viagens, carro, chaleira.",
   "loja": "AliExpress",
-  "preco": 36.68,
+  "preco": 18.53,
   "link": "https://pt.aliexpress.com/item/1005007011569705.html",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "530ml aco atividades garrafa inoxidavel termica"
  },
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "150w cafe eletrico graos moedor potente"
+ },
+ {
+  "data": "2026-12-26",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "500ml de aço inoxidável vácuo água quente isolamento térmico casal copo estilo garrafa térmica presente conjunto garrafa escritório negócios ao ar liv",
+  "loja": "AliExpress",
+  "preco": 55.89,
+  "link": "https://pt.aliexpress.com/item/1005010409202489.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "500ml aco agua inoxidavel quente vacuo"
  }
 ]
