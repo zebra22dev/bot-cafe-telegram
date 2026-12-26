@@ -2,18 +2,6 @@
  {
   "data": "2026-11-26",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Americano",
-  "titulo": "Copo térmico de aço inoxidável 304 de 600 ml com canudo, copo reutilizável de dupla camada para Americano gelado, café e água fria, portátil",
-  "loja": "AliExpress",
-  "preco": 25.99,
-  "link": "https://pt.aliexpress.com/item/1005008558085417.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "304 600 aco copo inoxidavel termico"
- },
- {
-  "data": "2026-11-26",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "WX9451",
   "titulo": "Garrafa Termica 450 ML WX9451",
   "loja": "AliExpress",
@@ -4289,9 +4277,9 @@
   "possivel_marca": "",
   "titulo": "Garrafa térmica de aço inoxidável de 530ml para atividades ao ar livre, copo de grande capacidade, portátil, para esportes, viagens, carro, chaleira.",
   "loja": "AliExpress",
-  "preco": 18.53,
-  "link": "https://pt.aliexpress.com/item/1005007011569705.html",
-  "vezes": 2,
+  "preco": 28.18,
+  "link": "https://pt.aliexpress.com/item/1005012735052813.html",
+  "vezes": 3,
   "novo": false,
   "chave": "530ml aco atividades garrafa inoxidavel termica"
  },
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "400ml 600ml cafe cafeteira jarra vidro"
+ },
+ {
+  "data": "2026-12-26",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Gigante",
+  "titulo": "💥 Garrafa Térmica Gigante Hiddra 1200ml Bebidas Quentes Frias H1200 Verde Claro - R$72,99",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 72.99,
+  "link": "https://meli.la/334G4GE",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1200ml bebidas garrafa gigante hiddra termica"
  }
 ]
