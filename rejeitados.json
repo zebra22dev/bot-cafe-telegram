@@ -2,18 +2,6 @@
  {
   "data": "2026-11-26",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Copo térmico mini de 300 ml em aço inoxidável, garrafa a vácuo com anel de suporte, copo isolado para carro, garrafa de água portátil para viagem, can",
-  "loja": "AliExpress",
-  "preco": 24.89,
-  "link": "https://pt.aliexpress.com/item/1005013640528025.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "300 aco copo mini ml termico"
- },
- {
-  "data": "2026-11-26",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "TIVAXO",
   "titulo": "GARRAFA TÉRMICA TIVAXO 500ML",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe manivela manual moedor rebarba vintage"
+ },
+ {
+  "data": "2026-12-27",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Precisão",
+  "titulo": "Balança de Precisão Portátil 1000g X 0.01g - Balança Digital para Alimentos, Joias, Onças/Grãos, Balança Digital de Bolso, Mini Balança, Balança Compa",
+  "loja": "AliExpress",
+  "preco": 13.2,
+  "link": "https://pt.aliexpress.com/item/1005012162706904.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "01g 1000g balanca balanca portatil precisao"
  }
 ]
