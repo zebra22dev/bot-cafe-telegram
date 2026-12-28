@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-12-09",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Tres",
-  "titulo": "Cafeteira Tres Automática Lov Vermelha",
-  "loja": "Mercado Livre",
-  "preco": 187.0,
-  "link": "https://www.promobit.com.br/oferta/cafeteira-tres-automatica-lov-vermelha-3263161/",
-  "vezes": 6,
-  "novo": false,
-  "chave": "automatica cafeteira lov tres vermelha"
- },
- {
   "data": "2026-11-26",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Leonidas",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe graos manual manual moedor moedor"
+ },
+ {
+  "data": "2026-12-28",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Rebarbas",
+  "titulo": "💥 Moedor de Café Elétrico - 220V - com 28 configurações de moagem precisas para 12 xícaras, Moedor De Rebarbas Ajustável, Mó inox",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 200.0,
+  "link": "https://link.amazon/B0bUzSCRC",
+  "vezes": 1,
+  "novo": true,
+  "chave": "28 cafe configuracoes eletrico moagem moedor"
  }
 ]
