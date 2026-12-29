@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-26",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Leonidas",
-  "titulo": "Garrafa Térmica Leonidas, 1l, 24h Frio E 12h Quente, Metal, Branco, Ln-bt-st1000mlw",
-  "loja": "KaBuM! (PIX)",
-  "preco": 40.49,
-  "link": "https://www.kabum.com.br/produto/1059628/garrafa-termica-leonidas-1l-24h-frio-e-12h-quente-metal-branco-ln-bt-st1000mlw",
-  "vezes": 1,
-  "novo": false,
-  "chave": "1l 24h frio garrafa leonidas termica"
- },
- {
   "data": "2026-12-06",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Bebê",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "28 cafe configuracoes eletrico moagem moedor"
+ },
+ {
+  "data": "2026-12-29",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "A26F",
+  "titulo": "A26F - Balança Digital Portátil para Café, Balança de Cozinha de Alta Precisão Recarregável com Temporizador, 2 kg/0,1 g de Precisão, Acessórios para ",
+  "loja": "AliExpress",
+  "preco": 129.59,
+  "link": "https://pt.aliexpress.com/item/1005013866841391.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "a26f balanca balanca cafe digital portatil"
  }
 ]
