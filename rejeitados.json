@@ -2,18 +2,6 @@
  {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "WISDOM",
-  "titulo": "CF WISDOM Jarro de Leite de Aço Inoxidável 600ml Latte Art Copo de Espuma de Leite Jarra de Espuma de Café Ferramentas de Barista Casa Cozinha Café Us",
-  "loja": "AliExpress",
-  "preco": 79.49,
-  "link": "https://pt.aliexpress.com/item/1005009024165174.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "aco cf inoxidavel jarro leite wisdom"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Delta",
   "titulo": "Cafeteira de Cápsulas Delta Q MiniQool, Vermelho, 220 volts",
   "loja": "Telegram @cupons",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "artesanato conjunto diy ferramentas moedor tabaco"
+ },
+ {
+  "data": "2026-12-30",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Medidora",
+  "titulo": "Jarra Medidora de Aço Inoxidável para Café 350ml 600ml 1000ml, Jarra para Espumar Leite para Latte e Cappuccino, Uso Doméstico",
+  "loja": "AliExpress",
+  "preco": 39.39,
+  "link": "https://pt.aliexpress.com/item/1005012398750370.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "350ml aco cafe inoxidavel jarra medidora"
  }
 ]
