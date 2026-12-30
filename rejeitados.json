@@ -1,17 +1,5 @@
 [
  {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Delta",
-  "titulo": "Cafeteira de Cápsulas Delta Q MiniQool, Vermelho, 220 volts",
-  "loja": "Telegram @cupons",
-  "preco": 149.0,
-  "link": "https://www.promobit.com.br/oferta/cafeteira-de-capsulas-delta-q-miniqool-vermelho-220-volts-3264572/",
-  "vezes": 2,
-  "novo": false,
-  "chave": "220 cafeteira capsulas delta miniqool vermelho"
- },
- {
   "data": "2026-12-21",
   "motivo": "marca não reconhecida",
   "possivel_marca": "GOURMET",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "350ml aco cafe inoxidavel jarra medidora"
+ },
+ {
+  "data": "2026-12-30",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Gongfu",
+  "titulo": "Jarra de café de vidro com alça de madeira 400 ml jarra de vidro borossilicato para café de verter à mão e chá Gongfu Chahai",
+  "loja": "AliExpress",
+  "preco": 116.99,
+  "link": "https://pt.aliexpress.com/item/1005013861252497.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "400 alca cafe jarra madeira vidro"
  }
 ]
