@@ -2,18 +2,6 @@
  {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Regiões",
-  "titulo": "Café Regiões Brasileiras Sul De Minas 250g",
-  "loja": "Amazon",
-  "preco": 15.99,
-  "link": "https://www.promobit.com.br/oferta/cafe-regioes-brasileiras-sul-de-minas-250g-3264671/",
-  "vezes": 1,
-  "novo": false,
-  "chave": "250g brasileiras cafe minas regioes sul"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Balança eletrônica de café inteligente, alta precisão, temporização digital, lcd, 3kg/0.1g, balança de café, medição de peso para cozinha",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "cafe cafeteira eletrica expresso maquina portatil"
+ },
+ {
+  "data": "2026-12-31",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor de café portátil, moedor de grãos de café totalmente automático, triturador, máquina de moer e pulverizar, máquina de moer e pulverizar",
+  "loja": "AliExpress",
+  "preco": 16.36,
+  "link": "https://pt.aliexpress.com/item/1005013892265166.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe cafe graos moedor moedor portatil"
  }
 ]
