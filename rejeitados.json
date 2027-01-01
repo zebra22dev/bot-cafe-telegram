@@ -2,18 +2,6 @@
  {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Recarregável",
-  "titulo": "Balança Digital de Café Expresso Recarregável por USB com Temporizador, Tela Digital LED, 3kg 0.1g de Precisão, Ferramenta de Cozinha para Café, Prese",
-  "loja": "AliExpress",
-  "preco": 57.44,
-  "link": "https://pt.aliexpress.com/item/1005013102614002.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "balanca cafe digital expresso por recarregavel"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Acessórios",
   "titulo": "Acessórios para café de barista, jarra de aço inoxidável para espumar leite, jarra para creme de latte art, copo para vaporização de café expresso, ut",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "450 cafe espumar jarra leite ml"
+ },
+ {
+  "data": "2027-01-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cyclone",
+  "titulo": "Cafeteira Cyclone 500ml Transparente com Design Aromático, Ferramenta Premium para Preparo de Café em Vidro",
+  "loja": "AliExpress",
+  "preco": 115.59,
+  "link": "https://pt.aliexpress.com/item/1005013733846832.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "500ml aromatico cafeteira cyclone design transparente"
  }
 ]
