@@ -2,18 +2,6 @@
  {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Agitador",
-  "titulo": "Agitador Espresso para Agitador de Café em Pó, Ferramenta de Distribuição para Portafilter, WDT, 51mm, 54mm, 53mm, 58mm",
-  "loja": "AliExpress",
-  "preco": 18.99,
-  "link": "https://pt.aliexpress.com/item/1005006868001197.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "agitador agitador cafe espresso ferramenta po"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Moedor de café portátil, aço inoxidável, manivela, ferramenta de cozinha, grão de madeira",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe ceramica graos manual moedor moinho"
+ },
+ {
+  "data": "2027-01-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Base",
+  "titulo": "Base de Silicone Antiderrapante para Tamper de Café com Suporte para Ferramentas de Espresso e Distribuidor de Borra de Café",
+  "loja": "AliExpress",
+  "preco": 17.64,
+  "link": "https://pt.aliexpress.com/item/1005010759323990.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "antiderrapante base cafe silicone suporte tamper"
  }
 ]
