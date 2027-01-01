@@ -2,18 +2,6 @@
  {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Naturehike",
-  "titulo": "Naturehike 18l mochila de acampamento portátil ultraleve à prova dwaterproof água sacos náilon homem ao ar livre dobrável esportes viagem caminhadas m",
-  "loja": "AliExpress",
-  "preco": 51.99,
-  "link": "https://pt.aliexpress.com/item/1005006997632307.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "18l acampamento mochila naturehike portatil ultraleve"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Agitador",
   "titulo": "Agitador Espresso para Agitador de Café em Pó, Ferramenta de Distribuição para Portafilter, WDT, 51mm, 54mm, 53mm, 58mm",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "aquecimento cafeteira espresso portatil s58pro starseeker"
+ },
+ {
+  "data": "2027-01-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor de grãos de café manual com moinho de cerâmica cabo de aço inoxidável e estilo retrô com detalhes em madeira",
+  "loja": "AliExpress",
+  "preco": 31.41,
+  "link": "https://pt.aliexpress.com/item/1005013885136038.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe ceramica graos manual moedor moinho"
  }
 ]
