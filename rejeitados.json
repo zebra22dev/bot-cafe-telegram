@@ -2,18 +2,6 @@
  {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "IGBT",
-  "titulo": "1350V IGBT Transistor 【10 PEÇAS/LOTE】 Transistor IGBT Original G25T135BKR3S CRG25T135BKR3S G20T135BKR3S CRG20T135BKR3S TO-247 1350V em Estoque de Boa ",
-  "loja": "AliExpress",
-  "preco": 66.75,
-  "link": "https://pt.aliexpress.com/item/1005011978082371.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "10 1350v igbt lote pecas transistor"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Recarregável",
   "titulo": "Balança Digital de Café Expresso Recarregável por USB com Temporizador, Tela Digital LED, 3kg 0.1g de Precisão, Ferramenta de Cozinha para Café, Prese",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe hora moido na nivel outro"
+ },
+ {
+  "data": "2027-01-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de 450 ml para espumar leite e café em aço inoxidável 304 com escala precisa utensílio profissional de alta qualidade para baristas de café e la",
+  "loja": "AliExpress",
+  "preco": 23.48,
+  "link": "https://pt.aliexpress.com/item/1005013835943884.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "450 cafe espumar jarra leite ml"
  }
 ]
