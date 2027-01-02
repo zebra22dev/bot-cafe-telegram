@@ -3,18 +3,6 @@
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Timer",
-  "titulo": "Balança Digital de Café com Timer e Tela, USB, 3kg de Peso Máximo, Medição de Alta Precisão 0.1g em Oz/ml/g, Balança de Cozinha",
-  "loja": "AliExpress",
-  "preco": 31.99,
-  "link": "https://pt.aliexpress.com/item/1005013183075685.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "balanca cafe digital tela timer usb"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
-  "possivel_marca": "Timer",
   "titulo": "Balança Digital para Café 3kg/0.1g com Timer, Ferramenta de Cozinha Multifuncional, Balança para Preparo de Café, Espresso e Drip com Display LCD",
   "loja": "AliExpress",
   "preco": 34.99,
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "base cafe calcador feepie nogueira universal"
+ },
+ {
+  "data": "2027-01-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "União",
+  "titulo": "Café em Cápsulas União Clássico, 52g, Pack com 10 Unidades",
+  "loja": "Telegram @cupons",
+  "preco": 14.0,
+  "link": "https://amzn.to/4lzYXHA",
+  "vezes": 1,
+  "novo": true,
+  "chave": "52g cafe capsulas classico pack uniao"
  }
 ]
