@@ -2,18 +2,6 @@
  {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "",
-  "titulo": "Chaleira de vidro gotejamento Chaleira de café de vidro manual com filtro de aço inoxidável gotejamento cerveja quente cafeteira gotejador barista des",
-  "loja": "AliExpress",
-  "preco": 41.99,
-  "link": "https://pt.aliexpress.com/item/1005006996063157.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "cafe chaleira chaleira gotejamento vidro vidro"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "Transparente",
   "titulo": "Transparente vidro de borosilicato espresso barista despeje sobre cafeteira servidor gotejador acessórios ferramentas",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "cafe copo doseador feijao leeseph madeira"
+ },
+ {
+  "data": "2027-01-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "50/100 pçs sacos de filtro de café descartável gotejamento pacote de papel de café portátil pendurado orelha espresso café acessórios ferramenta de ch",
+  "loja": "AliExpress",
+  "preco": 5.99,
+  "link": "https://pt.aliexpress.com/item/1005006995800516.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "100 50 cafe filtro pcs sacos"
  }
 ]
