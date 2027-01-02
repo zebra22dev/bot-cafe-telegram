@@ -2,18 +2,6 @@
  {
   "data": "2026-11-27",
   "motivo": "marca não reconhecida",
-  "possivel_marca": "Timer",
-  "titulo": "Balança Digital para Café 3kg/0.1g com Timer, Ferramenta de Cozinha Multifuncional, Balança para Preparo de Café, Espresso e Drip com Display LCD",
-  "loja": "AliExpress",
-  "preco": 34.99,
-  "link": "https://pt.aliexpress.com/item/1005012268795107.html",
-  "vezes": 1,
-  "novo": false,
-  "chave": "1g 3kg balanca cafe digital timer"
- },
- {
-  "data": "2026-11-27",
-  "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Chaleira de vidro gotejamento Chaleira de café de vidro manual com filtro de aço inoxidável gotejamento cerveja quente cafeteira gotejador barista des",
   "loja": "AliExpress",
@@ -4798,5 +4786,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "52g cafe capsulas classico pack uniao"
+ },
+ {
+  "data": "2027-01-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Leeseph",
+  "titulo": "Leeseph copo doseador de feijão de café de madeira multifuncional e garrafa de spray leve conjunto de barista para melhorar a experiência de café de f",
+  "loja": "AliExpress",
+  "preco": 22.4,
+  "link": "https://pt.aliexpress.com/item/1005007554349245.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe copo doseador feijao leeseph madeira"
  }
 ]
